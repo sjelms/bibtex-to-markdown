@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-02T10:36:50
+amended: 2026-12-02T10:45:41
 ---
 
 # Directory
@@ -136,6 +136,7 @@ amended: 2026-12-02T10:36:50
 - [[@MacCarthy2019-gn|Walter Gropius - Visionary Founder Of The Bauhaus]]
 - [[@Goulding2019-hp|Offsite Production And Manufacturing For Innovative Construction - People, Process, And Technology]]
 - [[@Muller2019-zm|The Tyranny Of Metrics]]
+- [[@Mokyr2019-dz|The British Industrial Revolution - An Economic Perspective]]
 - [[@Boughton2019-vx|Municipal Dreams - The Rise And Fall Of Council Housing]]
 - [[@Hatcher2019-nd|Seven Centuries Of Unreal Wages - The Unreliable Data, Sources And Methods That Have Been Used For Measuring Standards Of Living In The Past]]
 - [[@Lawson2019-tt|Design In Modular Construction]]
@@ -198,6 +199,7 @@ amended: 2026-12-02T10:36:50
 - [[@Roser2016-pm|Faster, Better, Cheaper In The History Of Manufacturing - From The Stone Age To Lean Manufacturing And Beyond]]
 - [[@Steinicke2016-nh|Being Really Virtual - Immersive Natives And The Future Of Virtual Reality]]
 - [[@Knapp2016-al|Sprint - How To Solve Big Problems And Test New Ideas In Just Five Days]]
+- [[@Mokyr2016-bp|A Culture Of Growth - The Origins Of The Modern Economy]]
 - [[@Noguchi2016-bw|ZEMCH - Toward The Delivery Of Zero Energy Mass Custom Homes]]
 - [[@Aitchison2016-ok|The Architecture Of Industry - Changing Paradigms In Industrial Building And Planning]]
 - [[@Marmot2016-bk|The Health Gap - The Challenge Of An Unequal World]]
@@ -343,6 +345,7 @@ amended: 2026-12-02T10:36:50
 ### 2002
 - [[@Beckett2002-tf|Life, Work And Learning - Practice In Postmodernity]]
 - [[@Hitchcock2002-ov|Research And The Teacher - A Qualitative Introduction To School-Based Research]]
+- [[@Mokyr2002-cx|The Gifts Of Athena - Historical Origins Of The Knowledge Economy]]
 - [[@Best2002-kk|Describing Construction - Industries, Projects, And Firms]]
 ### 2001
 - [[@Ehrenreich2001-wn|Nickel And Dimed - On (Not) Getting By In America]]

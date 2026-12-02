@@ -10,6 +10,7 @@ type: "[[@article]]"
 tags:
   - RCPSP_Takt_Taylorism
   - _BibTex-to-MD-Git
+  - Econ-Labor
   - Labor
   - Economics
   - git-lit

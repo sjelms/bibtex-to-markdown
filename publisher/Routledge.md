@@ -133,6 +133,7 @@ category:
 [[@Marsick1990-un|Informal And Incidental Learning In The Workplace]]
 [[@Menacere2016-fn|When More Does Not Mean Better]]
 [[@Michelsen2018-zg|Vocational Education In The Nordic Countries]]
+[[@Mokyr2019-dz|The British Industrial Revolution]]
 [[@Moodie2002-nc|Identifying Vocational Education And Training]]
 [[@Moradi2024-uw|Routledge Handbook Of Collaboration In Construction]]
 [[@Mortimore2006-dm|Dyslexia And Difficulties With Study Skills In Higher Education]]
