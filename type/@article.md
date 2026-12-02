@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-11-27T10:28:02
+amended: 2026-12-02T10:36:50
 ---
 
 # Directory
@@ -36,6 +36,7 @@ amended: 2026-11-27T10:28:02
 - [[@Bharani2025-ii|The Gilbreth Contribution To Operating Room Management And Surgical Ergonomics]]
 ### 2024
 - [[@Foster2024-at|Tiktok-Inspired Self-Diagnosis And Its Implications For Educational Psychology Practice]]
+- [[@Magdy_Kamal2024-yq|An Analogical JV Case Study On NUMMI]]
 - [[@Grzybowski2024-qn|A History Of Artificial Intelligence]]
 - [[@Margaryan2024-ws|The Duality Of Global Online Labour Platforms As Restrictive‐expansive Sites Of Workplace Learning And Skill Development]]
 - [[@Smith2024-te|Braverman And Textit Labor And Monopoly Capital - A Retrospective]]
@@ -460,6 +461,7 @@ amended: 2026-11-27T10:28:02
 ### 1997
 - [[@Agnew1997-vn|Deskilling And Reskilling Within The Labour Process - The Case Of Computer Integrated Manufacturing]]
 - [[@Tessmer1997-jm|The Role Of Context In Learning And Instructional Design]]
+- [[@Adler1997-rt|Ergonomics, Employee Involvement, And The Toyota Production System - A Case Study Of NUMMI's 1993 Model Introduction]]
 - [[@Tomlinson1997-tn|Edward Lee Thorndike And John Dewey On The Science Of Education]]
 ### 1996
 - [[@Phillips1996-is|How Much Is The Training Worth?]]
