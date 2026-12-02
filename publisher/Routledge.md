@@ -45,6 +45,7 @@ category:
 [[@Billett2001-nj|Learning In The Workplace]]
 [[@Billett2004-vj|Learning Through Work]]
 [[@Bishop2009-co|Constructing Learning]]
+[[@Bizley2010-ns|Architecture In Detail II]]
 [[@Brockmann2011-xs|Knowledge, Skills, And Competence In The European Labour Market]]
 [[@Brown2004-oo|Supporting Learning In Advanced Supply Systems In The Automotive And Aerospace Industries]]
 [[@Bryan2025-bs|Key Thinkers In Industrial And Organizational Psychology]]

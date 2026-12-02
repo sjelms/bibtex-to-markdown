@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-02T10:45:41
+amended: 2026-12-02T11:03:20
 ---
 
 # Directory
@@ -297,6 +297,7 @@ amended: 2026-12-02T10:45:41
 ### 2010
 - [[@Bryson2010-zi|At Home - A Short History Of Private Life]]
 - [[@Guile2010-cq|The Learning Challenge Of The Knowledge Economy]]
+- [[@Bizley2010-ns|Architecture In Detail II]]
 - [[@Hammersley2010-oe|Methodology - Who Needs It?]]
 - [[@Smith2010-we|Prefab Architecture A Guide To Modular Design And Construction]]
 - [[@Dubner2010-ee|Superfreakonomics - Global Cooling, Patriotic Prostitutes And Why Suicide Bombers Should Buy Life Insurance]]
