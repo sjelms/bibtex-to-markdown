@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-06T09:40:10
+amended: 2026-12-06T10:06:46
 ---
 
 # Directory
@@ -498,6 +498,7 @@ amended: 2026-12-06T09:40:10
 ### 1989
 - [[@Towers1989-ll|Running The Gauntlet - British Trade Unions Under Thatcher, 1979–1988]]
 - [[@Lagemann1989-vu|The Plural Worlds Of Educational Research]]
+- [[@Greeno1989-yz|A Perspective On Thinking]]
 - [[@Brown1989-lt|Situated Cognition And The Culture Of Learning]]
 ### 1988
 - [[@Baldwin1988-bg|Transfer Of Training - A Review And Directions For Future Research]]
