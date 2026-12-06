@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-06T11:04:06
+amended: 2026-12-06T11:04:34
 ---
 
 # Directory
