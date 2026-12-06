@@ -17,6 +17,7 @@ tags:
   - Future-of-Work
   - _BibTex-to-MD-Git
   - Audible
+  - Kindle
   - Book-physical
   - Cited-for-Frontiers
   - Audiobook
