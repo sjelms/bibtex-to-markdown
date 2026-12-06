@@ -10,8 +10,8 @@ aliases:
 ## Susan E Newman
 
 ### Content:
-[[@Collins1987-me|Cognitive Apprenticeship]]
+[[@Collins1989-ry|Cognitive Apprenticeship]]
 
 #### Bibliography:
 
-![[@Collins1987-me]]
+![[@Collins1989-ry]]

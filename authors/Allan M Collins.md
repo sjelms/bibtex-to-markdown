@@ -11,13 +11,13 @@ aliases:
 
 ### Content:
 [[@Brown1989-lt|Situated Cognition And The Culture Of Learning]]
-[[@Collins1987-me|Cognitive Apprenticeship]]
+[[@Collins1989-ry|Cognitive Apprenticeship]]
 [[@Collins2018-ut|Rethinking Education In The Age Of Technology]]
 
 #### Bibliography:
 
 ![[@Brown1989-lt]]
 
-![[@Collins1987-me]]
+![[@Collins1989-ry]]
 
 ![[@Collins2018-ut]]

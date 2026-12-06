@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-06T16:35:44
+amended: 2026-12-06T16:39:29
 ---
 
 # Directory
@@ -318,12 +318,11 @@ amended: 2026-12-06T16:35:44
 - [[@Littler1990-oy|The Labour Process Debate - A Theoretical Review 1974–88]]
 ## 1980-1989
 ### 1989
+- [[@Collins1989-ry|Cognitive Apprenticeship - Teaching The Crafts Of Reading, Writing, And Mathematics]]
 - [[@Brown1989-te|Guided, Cooperative Learning And Individual Knowledge Acquisition]]
 ### 1988
 - [[@Lesgold1988-at|Sherlock - A Coached Practice Environment For An Electronics Troubleshooting Job]]
 - [[@Gott1988-dw|Apprenticeship Instruction For Real-World Tasks - The Coordination Of Procedures, Mental Models, And Strategies]]
-### 1987
-- [[@Collins1987-me|Cognitive Apprenticeship - Teaching The Crafts Of Reading, Writing, And Mathematics]]
 ### 1985
 - [[@Wertsch1985-ar|Extending Vygotsky’s Semiotic Analysis - Propositional And Discourse Referentiality]]
 - [[@Wertsch1985-ap|Mind And Society]]

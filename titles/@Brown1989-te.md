@@ -3,7 +3,7 @@ title: Guided, Cooperative Learning And Individual Knowledge Acquisition
 year: 1989
 author - 1: "[[Ann L Brown]]"
 author - 2: "[[Annemarie S Palincsar]]"
-editor - 1: "[[Lauren Resnick]]"
+editor - 1: "[[Lauren B Resnick]]"
 key: "[[@Brown1989-te]]"
 booktitle: Knowing, Learning, and Instruction -  Essays in Honor of Robert Glaser
 aliases:

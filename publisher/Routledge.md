@@ -62,6 +62,7 @@ category:
 [[@Christensen2020-kv|Managing Disruption]]
 [[@Chudley2020-uy|Chudley And Greeno's Building Construction Handbook]]
 [[@Clarke2011-aq|Trade? Job? Or Occupation? The Development Of Occupational Labour Markets For Bricklaying And Lorry Driving]]
+[[@Collins1989-ry|Cognitive Apprenticeship]]
 [[@Dainty2000-cc|A Grounded Theory Of Women's Career Under-Achievement In Large UK Construction Companies]]
 [[@Danermark2005-wo|Explaining Society]]
 [[@Danermark2019-uv|Explaining Society]]
