@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-06T11:07:34
+amended: 2026-12-06T11:09:41
 ---
 
 # Directory
@@ -63,7 +63,6 @@ amended: 2026-12-06T11:07:34
 - [[@Hussien2020-bt|A Review Of Mixed-Reality Applications In Construction 4.0]]
 - [[@Fauville2020-dy|Virtual Reality As A Promising Tool To Promote Climate Change Awareness]]
 - [[@Nilsen2020-cb|Making Sense Of Implementation Theories, Models, And Frameworks]]
-- [[@Billett2020-rv|Working And Learning]]
 ## 2010-2019
 ### 2019
 - [[@Hoeve2019-ip|Innovative Work-Based Learning For Responsive Vocational Education And Training (VET) - Lessons From Dutch Higher VET]]
@@ -287,6 +286,7 @@ amended: 2026-12-06T11:07:34
 - [[@Charmaz2001-wf|Grounded Theory In Ethnography]]
 - [[@Charmaz2001-np|Qualitative Interviewing And Grounded Theory Analysis]]
 - [[@Opwis2001-vw|Instructional Technology - Cognitive Science Perspectives]]
+- [[@Billett2001-qq|Working And Learning]]
 ### 2000
 - [[@Prahalad2000-xb|The Core Competence Of The Corporation]]
 - [[@Ryan2000-ql|Data Management And Analysis Methods]]
