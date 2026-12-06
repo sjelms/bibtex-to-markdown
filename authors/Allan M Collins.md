@@ -1,5 +1,5 @@
 ---
-author: "Allan Collins"
+author: "Allan M Collins"
 institution:
 field:
 type:
@@ -7,7 +7,7 @@ aliases:
   - Collins
 ---
 
-## Allan Collins
+## Allan M Collins
 
 ### Content:
 [[@Brown1989-lt|Situated Cognition And The Culture Of Learning]]
