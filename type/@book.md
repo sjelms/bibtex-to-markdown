@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-06T09:25:39
+amended: 2026-12-06T09:40:10
 ---
 
 # Directory
@@ -365,6 +365,7 @@ amended: 2026-12-06T09:25:39
 - [[@Engestrom1999-iv|When The Center Does Not Hold - The Importance Of Knotworking]]
 - [[@Wenger1999-mt|Communities Of Practice - Learning, Meaning, And Identity]]
 ### 1998
+- [[@Winch1998-ak|The Philosophy Of Human Learning]]
 - [[@Denzin1998-me|Strategies Of Qualitative Inquiry]]
 - [[@Thompson1998-mr|Workplaces Of The Future]]
 ### 1997
