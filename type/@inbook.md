@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-06T15:29:42
+amended: 2026-12-06T16:35:44
 ---
 
 # Directory
@@ -87,7 +87,6 @@ amended: 2026-12-06T15:29:42
 - [[@Smith2019-lv|Productivity, Innovation And Disruption - A Study Of Offsite Construction In The United States]]
 - [[@Billett2019-so|Vocational Education And The Individual]]
 ### 2018
-- [[@Brown2018-wf|Guided, Cooperative Learning And Individual Knowledge Acquisition]]
 - [[@Janis2018-ek|A Systematic Literature Review - Human Roles, Competencies And Skills In Industry 4.0]]
 - [[@Stephenson2018-vj|In Search Of The Average Craftsman - Understanding Skilled Work And Wages In The Early Modern Building Trades And Wider Economy]]
 ### 2017
@@ -318,6 +317,8 @@ amended: 2026-12-06T15:29:42
 - [[@Friedman1990-gp|Managerial Strategies, Activities, Techniques And Technology - Towards A Complex Theory Of The Labour Process]]
 - [[@Littler1990-oy|The Labour Process Debate - A Theoretical Review 1974–88]]
 ## 1980-1989
+### 1989
+- [[@Brown1989-te|Guided, Cooperative Learning And Individual Knowledge Acquisition]]
 ### 1988
 - [[@Lesgold1988-at|Sherlock - A Coached Practice Environment For An Electronics Troubleshooting Job]]
 - [[@Gott1988-dw|Apprenticeship Instruction For Real-World Tasks - The Coordination Of Procedures, Mental Models, And Strategies]]

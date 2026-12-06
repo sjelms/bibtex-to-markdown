@@ -10,11 +10,11 @@ aliases:
 ## Lauren Resnick
 
 ### Content:
-[[@Brown2018-wf|Guided, Cooperative Learning And Individual Knowledge Acquisition]]
+[[@Brown1989-te|Guided, Cooperative Learning And Individual Knowledge Acquisition]]
 [[@Collins1987-me|Cognitive Apprenticeship]]
 
 #### Bibliography:
 
-![[@Brown2018-wf]]
+![[@Brown1989-te]]
 
 ![[@Collins1987-me]]

@@ -10,8 +10,8 @@ aliases:
 ## Annemarie S Palincsar
 
 ### Content:
-[[@Brown2018-wf|Guided, Cooperative Learning And Individual Knowledge Acquisition]]
+[[@Brown1989-te|Guided, Cooperative Learning And Individual Knowledge Acquisition]]
 
 #### Bibliography:
 
-![[@Brown2018-wf]]
+![[@Brown1989-te]]
