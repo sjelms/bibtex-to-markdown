@@ -10,6 +10,7 @@ category:
 ## American Psychological Association APA
 
 ### Content:
+[[@Anderson1982-cy|Acquisition Of Cognitive Skill]]
 [[@Bell2017-oz|100 Years Of Training And Development Research]]
 [[@Burkholder2000-xi|A Behavioral Interpretation Of Vygotsky's Theory Of Thought, Language, And Culture]]
 [[@Ericsson1993-vq|The Role Of Deliberate Practice In The Acquisition Of Expert Performance]]

@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-06T10:49:50
+amended: 2026-12-06T10:56:02
 ---
 
 # Directory
@@ -513,6 +513,7 @@ amended: 2026-12-06T10:49:50
 - [[@Hutcheson1984-gq|Educating Project Managers For The Construction Industry In Australia]]
 ### 1982
 - [[@Littler1982-yt|Bravermania And Beyond - Recent Theories Of The Labour Process]]
+- [[@Anderson1982-cy|Acquisition Of Cognitive Skill]]
 - [[@Finkelstein1982-sv|What Is Not Measurable, Make Measurable]]
 ### 1981
 - [[@Reingold1981-cb|Tidier Drawings Of Trees]]
