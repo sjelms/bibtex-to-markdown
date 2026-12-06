@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-06T15:19:46
+amended: 2026-12-06T15:29:42
 ---
 
 # Directory
@@ -526,6 +526,8 @@ amended: 2026-12-06T15:19:46
 - [[@Munsterberg1912-yz|Psychology And Economic Life - A Contribution To Applied Experimental Psychology]]
 ### 1911
 - [[@Taylor1911-mi|The Principles Of Scientific Management]]
+### 1910
+- [[@Dewey1910-cb|How We Think]]
 ## 1900-1909
 ### 1909
 - [[@Gilbreth1909-ix|Bricklaying System]]

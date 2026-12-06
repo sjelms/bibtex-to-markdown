@@ -10,6 +10,7 @@ aliases:
 ## John Dewey
 
 ### Content:
+[[@Dewey1910-cb|How We Think]]
 [[@Dewey1914-hd|A Policy Of Industrial Education]]
 [[@Dewey1916-uh|Democracy And Education]]
 [[@Dewey1922-al|Human Nature And Conduct]]
@@ -18,6 +19,8 @@ aliases:
 [[@Dewey1938-kx|Experience And Education]]
 
 #### Bibliography:
+
+![[@Dewey1910-cb]]
 
 ![[@Dewey1914-hd]]
 

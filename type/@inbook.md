@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-06T15:19:46
+amended: 2026-12-06T15:29:42
 ---
 
 # Directory
@@ -273,8 +273,8 @@ amended: 2026-12-06T15:19:46
 ### 2002
 - [[@Beckett2002-tx|Conceptualising Practice In Postmodernity]]
 - [[@Beckett2002-tv|Holism/organicism - Epistemological Implications Of Practice-Based Learning At Work]]
-- [[@Beckett2002-kr|Introduction - Life In The Swamp]]
 - [[@Beckett2002-ya|Introduction - Celebrating The Swamp]]
+- [[@Beckett2002-kr|Introduction - Life In The Swamp]]
 - [[@Beckett2002-va|Know How - Practice At Close Quarters]]
 - [[@Beckett2002-ks|Know How And Judgement In Postmodernity]]
 - [[@Beckett2002-oz|Policies And Context - The Socio-Cultural Shaping Of Practice]]
