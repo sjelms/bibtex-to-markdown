@@ -36,6 +36,7 @@ tags:
   - EPubs-Books
   - _BibTex-to-MD-Git
   - Future-of-Work
+  - Kindle
   - ePub
   - Economics
   - Artificial-Intelligence-AI
