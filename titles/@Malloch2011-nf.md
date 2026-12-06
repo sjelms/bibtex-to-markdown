@@ -18,6 +18,7 @@ tags:
   - SAGE-Handbook-of-Workplace-Learning
   - _BibTex-to-MD-Git
   - EPubs-Books
+  - Kindle
   - _In-ClickUp
   - _In-Notion
   - _In-Readwise
