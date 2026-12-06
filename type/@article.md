@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-06T11:54:52
+amended: 2026-12-06T15:19:46
 ---
 
 # Directory
@@ -224,6 +224,7 @@ amended: 2026-12-06T11:54:52
 - [[@Zheng2017-al|Prompted Self-Regulated Learning Assessment And Its Effect For Achieving ASCE Vision 2025]]
 ### 2016
 - [[@Kaklauskas2016-uk|Intelligent Decision-Support Systems And The Internet Of Things For The Smart Built Environment]]
+- [[@Flyvbjerg2016-up|The Principle Of The Malevolent Hiding Hand; Or, The Planning Fallacy Writ Large]]
 - [[@Vogel-Heuser2016-ng|Guest Editorial Industry 4.0–Prerequisites And Visions]]
 - [[@European-Commission2016-md|Upskilling Pathways - New Opportunities For Adults]]
 - [[@Brugger2016-em|The Neoclassical Approach To Induced Technical Change - From Hicks To Acemoglu]]
@@ -359,6 +360,7 @@ amended: 2026-12-06T11:54:52
 ### 2006
 - [[@Bleakley2006-zo|Broadening Conceptions Of Learning In Medical Education - The Message From Teamworking]]
 - [[@Fuller2006-ki|Continuity, Change And Conflict - The Role Of Learning And Knowing In Different Productive Systems]]
+- [[@Flyvbjerg2006-vk|Five Misunderstandings About Case-Study Research, Qualitative Inquiry,]]
 - [[@Autor2006-eo|The Polarization Of The U.s. Labor Market]]
 - [[@Taylor2006-hm|Making Meaning Of Local Nonformal Education - Practitioner’s Perspective]]
 - [[@Wing2006-tj|Computational Thinking]]
