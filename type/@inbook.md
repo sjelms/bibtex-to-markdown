@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-06T10:49:21
+amended: 2026-12-06T10:49:50
 ---
 
 # Directory
@@ -87,6 +87,7 @@ amended: 2026-12-06T10:49:21
 - [[@Smith2019-lv|Productivity, Innovation And Disruption - A Study Of Offsite Construction In The United States]]
 - [[@Billett2019-so|Vocational Education And The Individual]]
 ### 2018
+- [[@Brown2018-wf|Guided, Cooperative Learning And Individual Knowledge Acquisition]]
 - [[@Janis2018-ek|A Systematic Literature Review - Human Roles, Competencies And Skills In Industry 4.0]]
 - [[@Stephenson2018-vj|In Search Of The Average Craftsman - Understanding Skilled Work And Wages In The Early Modern Building Trades And Wider Economy]]
 ### 2017
