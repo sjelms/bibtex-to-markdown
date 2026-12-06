@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-06T11:04:34
+amended: 2026-12-06T11:07:34
 ---
 
 # Directory
@@ -63,6 +63,7 @@ amended: 2026-12-06T11:04:34
 - [[@Hussien2020-bt|A Review Of Mixed-Reality Applications In Construction 4.0]]
 - [[@Fauville2020-dy|Virtual Reality As A Promising Tool To Promote Climate Change Awareness]]
 - [[@Nilsen2020-cb|Making Sense Of Implementation Theories, Models, And Frameworks]]
+- [[@Billett2020-rv|Working And Learning]]
 ## 2010-2019
 ### 2019
 - [[@Hoeve2019-ip|Innovative Work-Based Learning For Responsive Vocational Education And Training (VET) - Lessons From Dutch Higher VET]]

@@ -30,6 +30,7 @@ aliases:
 [[@Billett2012-xz|Explaining Innovation At Work]]
 [[@Billett2014-wf|Mimetic Learning At Work]]
 [[@Billett2019-so|Vocational Education And The Individual]]
+[[@Billett2020-rv|Working And Learning]]
 [[@Goller2014-jx|Agentic Behaviour At Work]]
 [[@Halttunen2014-de|Promoting, Assessing, Recognizing And Certifying Lifelong Learning]]
 [[@Harteis2014-go|New Skills For New Jobs]]
@@ -75,6 +76,8 @@ aliases:
 ![[@Billett2014-wf]]
 
 ![[@Billett2019-so]]
+
+![[@Billett2020-rv]]
 
 ![[@Goller2014-jx]]
 
