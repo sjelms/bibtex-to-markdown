@@ -149,6 +149,7 @@ category:
 [[@Rice2017-wn|Offsite Construction Industry Meta-Analysis]]
 [[@Richard2017-jw|Industrialized Building System Categorization]]
 [[@Rupnik2017-gx|Mapping The Modular Industry]]
+[[@Ryle1949-jc|The Concept Of Mind]]
 [[@Sandanayake2023-yl|Key Components Of A VR-Enabled Interactive Platform To Facilitate Effective Construction Risk And Safety Education]]
 [[@Sangaramoorthy2020-hi|Rapid Ethnographic Assessments]]
 [[@Sawhney2020-tm|Construction 4.0]]

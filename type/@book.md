@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-02T11:03:20
+amended: 2026-12-06T09:08:11
 ---
 
 # Directory
@@ -481,6 +481,8 @@ amended: 2026-12-02T11:03:20
 ### 1951
 - [[@Kelly1951-kc|The Prefabrication Of Houses - A Study By The Albert Farwell Bemis Foundation Of The Prefabrication Industry In The United States]]
 ## 1940-1949
+### 1949
+- [[@Ryle1949-jc|The Concept Of Mind]]
 ### 1944
 - [[@Polanyi1944-bv|The Great Transformation - The Political And Economic Origins Of Our Time]]
 ### 1941
