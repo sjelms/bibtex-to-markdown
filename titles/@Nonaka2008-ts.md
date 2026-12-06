@@ -15,6 +15,7 @@ tags:
   - 2_Upgrade-MAY-2023
   - _BibTex-to-MD-Git
   - 003_Theoretical-Framework
+  - Kindle
   - ePub
   - Knowledge-Skill-Acquisition
   - git-lit

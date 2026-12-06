@@ -13,6 +13,7 @@ tags:
   - EPubs-Books
   - _BibTex-to-MD-Git
   - Audible
+  - Kindle
   - _XR-MR-VR-AR
   - Audiobook
   - ePub

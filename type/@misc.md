@@ -1,6 +1,6 @@
 ---
 type: "[[@misc]]"
-amended: 2026-12-06T10:33:43
+amended: 2026-12-06T10:34:46
 ---
 
 # Directory
