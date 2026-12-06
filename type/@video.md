@@ -1,6 +1,6 @@
 ---
 type: "[[@video]]"
-amended: 2026-12-06T10:56:02
+amended: 2026-12-06T11:04:06
 ---
 
 # Directory
