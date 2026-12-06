@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-06T11:09:41
+amended: 2026-12-06T11:16:20
 ---
 
 # Directory
@@ -286,6 +286,8 @@ amended: 2026-12-06T11:09:41
 - [[@Charmaz2001-wf|Grounded Theory In Ethnography]]
 - [[@Charmaz2001-np|Qualitative Interviewing And Grounded Theory Analysis]]
 - [[@Opwis2001-vw|Instructional Technology - Cognitive Science Perspectives]]
+- [[@Billett2001-go|A Workplace Curriculum Model]]
+- [[@Billett2001-lb|Guided Learning At Work]]
 - [[@Billett2001-qq|Working And Learning]]
 ### 2000
 - [[@Prahalad2000-xb|The Core Competence Of The Corporation]]

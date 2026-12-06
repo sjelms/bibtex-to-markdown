@@ -13,6 +13,8 @@ aliases:
 [[@Billett1994-nl|Situating Learning In The Workplace – Having Another Look At Apprenticeships]]
 [[@Billett1996-pa|Constructing Vocational Knowledge]]
 [[@Billett1999-em|Work As Social Practice]]
+[[@Billett2001-go|A Workplace Curriculum Model]]
+[[@Billett2001-lb|Guided Learning At Work]]
 [[@Billett2001-nj|Learning In The Workplace]]
 [[@Billett2001-qq|Working And Learning]]
 [[@Billett2001-xo|Learning Through Work]]
@@ -42,6 +44,10 @@ aliases:
 ![[@Billett1996-pa]]
 
 ![[@Billett1999-em]]
+
+![[@Billett2001-go]]
+
+![[@Billett2001-lb]]
 
 ![[@Billett2001-nj]]
 
