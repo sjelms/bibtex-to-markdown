@@ -14,6 +14,7 @@ volume: 34
 type: "[[@article]]"
 tags:
   - _BibTex-to-MD-Git
+  - Gilbert-Ryle
   - VET
   - Knowledge-Skill-Acquisition
   - Skill-demand

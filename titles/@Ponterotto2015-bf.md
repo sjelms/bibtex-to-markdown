@@ -14,6 +14,7 @@ tags:
   - Theory-and-Methods
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
+  - Gilbert-Ryle
   - PhD-Support-and-Training
   - Research-Methods
   - git-lit

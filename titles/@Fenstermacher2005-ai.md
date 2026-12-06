@@ -21,6 +21,7 @@ tags:
   - Notion-Catalogued
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
+  - Gilbert-Ryle
   - Knowledge-Skill-Acquisition
   - _Cataloged
   - git-lit

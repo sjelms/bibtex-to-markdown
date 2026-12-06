@@ -14,6 +14,7 @@ tags:
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
   - Marx_Labor
+  - Gilbert-Ryle
   - Research-Methods
   - git-lit
 ---

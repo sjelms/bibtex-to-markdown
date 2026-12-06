@@ -14,6 +14,7 @@ tags:
   - VET-TVET
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
+  - Gilbert-Ryle
   - VET
   - git-lit
 ---

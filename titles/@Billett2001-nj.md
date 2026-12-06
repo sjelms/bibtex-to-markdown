@@ -12,6 +12,7 @@ tags:
   - EPubs-Books
   - _BibTex-to-MD-Git
   - 003_Theoretical-Framework
+  - Gilbert-Ryle
   - _In-Notion
   - _In-Readwise
   - ePub

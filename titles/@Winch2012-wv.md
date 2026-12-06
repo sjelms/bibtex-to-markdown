@@ -11,6 +11,7 @@ type: "[[@book]]"
 tags:
   - _BibTex-to-MD-Git
   - EPubs-Books
+  - Gilbert-Ryle
   - ePub
   - Philosophy-of-Education
   - VET

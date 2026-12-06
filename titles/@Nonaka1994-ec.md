@@ -12,6 +12,7 @@ type: "[[@article]]"
 tags:
   - Journal-Articles
   - _BibTex-to-MD-Git
+  - Gilbert-Ryle
   - Knowledge-Skill-Acquisition
   - git-lit
 ---
