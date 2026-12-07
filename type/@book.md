@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-07T08:26:37
+amended: 2026-12-07T08:48:27
 ---
 
 # Directory
@@ -469,6 +469,7 @@ amended: 2026-12-07T08:26:37
 ### 1967
 - [[@Glaser1967-cp|The Discovery Of Grounded Theory - Strategies For Qualitative Research]]
 ### 1966
+- [[@Hilgard1966-il|Theories Of Learning]]
 - [[@Polanyi1966-zb|The Tacit Dimension]]
 - [[@Baran1966-xx|Monopoly Capital - An Essay On The American Economic And Social Order]]
 ### 1962
