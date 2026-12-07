@@ -11,7 +11,10 @@ aliases:
 
 ### Content:
 [[@Knowles1970-yh|The Modern Practice Of Adult Education]]
+[[@Knowles2020-rt|The Adult Learner]]
 
 #### Bibliography:
 
 ![[@Knowles1970-yh]]
+
+![[@Knowles2020-rt]]

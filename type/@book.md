@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-07T08:19:48
+amended: 2026-12-07T08:26:37
 ---
 
 # Directory
@@ -113,6 +113,7 @@ amended: 2026-12-07T08:19:48
 - [[@Williams2020-ck|Reflective Writing]]
 - [[@Forbes2020-sw|Lean Project Delivery And Integrated Practices In Modern Construction]]
 - [[@Pearson2020-je|England’s Co-Operative Movement - An Architectural History]]
+- [[@Knowles2020-rt|The Adult Learner - The Definitive Classic In Adult Education And Human Resource Development]]
 - [[@Wooldridge2020-ip|The Road To Conscious Machines - The Story Of AI]]
 - [[@Brockmann2020-sf|On-The-Job Training In Apprenticeship In England]]
 - [[@OECD2020-dl|OECD Skills Studies Strengthening The Governance Of Skills Systems Lessons From Six OECD Countries - Lessons From Six OECD Countries]]
