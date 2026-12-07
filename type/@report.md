@@ -1,6 +1,6 @@
 ---
 type: "[[@report]]"
-amended: 2026-12-07T09:28:51
+amended: 2026-12-07T11:46:58
 ---
 
 # Directory
@@ -33,6 +33,7 @@ amended: 2026-12-07T09:28:51
 - [[@Smith2023-fp|Offsite Construction For Housing - Research Roadmap]]
 - [[@Cole2023-zp|Modular Labour Report 2023]]
 ### 2022
+- [[@Curiosity-is-Keys2022-gg|Construction Hors Site - Avantages, Inconvénients And Potentiel Zéro Carbone]]
 - [[@Murdoch2022-wm|An Exploratory Study Of Factory-Built Homes And Their Implications For Affordability - Final Report]]
 - [[@Meisels2022-rj|2023 Engineering And Construction Industry Outlook]]
 ### 2021
