@@ -1,6 +1,6 @@
 ---
 type: "[[@report]]"
-amended: 2026-12-07T14:53:54
+amended: 2026-12-07T14:58:11
 ---
 
 # Directory
@@ -129,6 +129,7 @@ amended: 2026-12-07T14:53:54
 ### 2002
 - [[@Glaeser2002-vs|The Impact Of Zoning On Housing Affordability]]
 ### 2001
+- [[@Mansfield2001-gz|Linking Vocational Education And Training Standards And Employment Requirements - An International Manual]]
 - [[@Winter2001-it|A Community Guide To Factory-Built Housing]]
 ## 1990-1999
 ### 1998
