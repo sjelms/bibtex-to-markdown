@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-07T12:00:13
+amended: 2026-12-07T14:53:54
 ---
 
 # Directory
@@ -391,6 +391,7 @@ amended: 2026-12-07T12:00:13
 - [[@Ortony1993-si|Metaphor And Thought]]
 - [[@Becker1993-eu|Human Capital - A Theoretical And Empirical Analysis, With Special Reference To Education]]
 ### 1992
+- [[@Gonczi1992-no|Developing A Competent Workforce - Adult Learning Strategies For Vocational Educators And Trainers]]
 - [[@Australian_Education_Council_Mayer_Committee1992-na|Key Competencies - Report Of The Committee To Advise The Australian Education Council And Ministers Of Vocational Education, Employment And Training On Employment-Related Key Competencies For Postcompulsory Education And Training [Mayer Report]]]
 - [[@Hergenhahn1992-yt|An Introduction To The History Of Psychology]]
 ### 1991
