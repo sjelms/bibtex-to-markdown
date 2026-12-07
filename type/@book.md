@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-06T16:39:29
+amended: 2026-12-07T08:19:48
 ---
 
 # Directory
@@ -460,6 +460,8 @@ amended: 2026-12-06T16:39:29
 - [[@Terkel1972-sg|Working - People Talk About What They Do All Day And How They Feel About What They Do]]
 ### 1971
 - [[@Bandura1971-cl|Psychological Modeling - Conflicting Theories]]
+### 1970
+- [[@Knowles1970-yh|The Modern Practice Of Adult Education - Andragogy Versus Pedagogy]]
 ## 1960-1969
 ### 1968
 - [[@Merton1968-ny|Social Theory And Social Structure]]

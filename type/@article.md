@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-06T16:39:29
+amended: 2026-12-07T08:19:48
 ---
 
 # Directory
@@ -414,7 +414,6 @@ amended: 2026-12-06T16:39:29
 - [[@Farber2002-uc|Ronald Reagan And The Politics Of Declining Union Organization]]
 - [[@Finch2002-dw|The Role Of Grounded Theory In Developing Economic Theory]]
 - [[@Merrill2002-sc|First Principles Of Instruction]]
-- [[@Knowles2002-ic|Malcolm Knowles, Informal Adult Education, Self-Direction, And Andragogy]]
 - [[@Prensky2002-ml|The Motivation Of Gameplay - The Real 21st Century Learning Revolution]]
 - [[@Boreham2002-at|Work Process Knowledge, Curriculum Control And The Work-Based Route To Vocational Qualifications]]
 - [[@Billett2002-bq|Critiquing Workplace Learning Discourses - Participation And Continuity At Work]]
