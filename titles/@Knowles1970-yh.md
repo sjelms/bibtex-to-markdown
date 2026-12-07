@@ -12,8 +12,9 @@ tags:
   - Journal-Articles
   - _BibTex-to-MD-Git
   - Andragogy
-  - _New-Literature
   - git-lit
+  - Education
+  - Philosophy-of-Education
 ---
 
 > [!bibliography]
