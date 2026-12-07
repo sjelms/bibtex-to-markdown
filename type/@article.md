@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-07T11:46:58
+amended: 2026-12-07T12:00:13
 ---
 
 # Directory
@@ -134,6 +134,7 @@ amended: 2026-12-07T11:46:58
 - [[@Bishop2020-ox|Firm Size And Workplace Learning Processes - A Study Of The Restaurant Sector]]
 - [[@Hall2020-iw|Mirror-Breaking Strategies To Enable Digital Manufacturing In Silicon Valley Construction Firms - A Comparative Case Study]]
 - [[@Lerner2020-pg|An Immersive Multi-User Virtual Reality For Emergency Simulation Training - Usability Study]]
+- [[@Forcael2020-gi|Construction 4.0 - A Literature Review]]
 - [[@Minooei2020-uz|Young Talent Motivations To Pursue Craft Careers In Construction - The Theory Of Planned Behavior]]
 - [[@Vinayan2020-md|Upskilling And Reskilling The Workforce Via Industry Driven Technical And Vocational Education And Training - Strategies To Initiate Industry/institution Partnership In Malaysia]]
 - [[@Rintala2020-on|Vocational Education And Learners’ Experienced Workplace Curriculum]]
