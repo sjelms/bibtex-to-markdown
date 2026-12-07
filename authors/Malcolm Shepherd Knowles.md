@@ -10,7 +10,7 @@ aliases:
 ## Malcolm Shepherd Knowles
 
 ### Content:
-[[@Knowles1970-yh|The Modern Practice Of Adult Education]]
+[[@Knowles1970-yh|What Is Andragogy?]]
 [[@Knowles2020-rt|The Adult Learner]]
 
 #### Bibliography:

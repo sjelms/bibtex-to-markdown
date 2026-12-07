@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-07T08:48:27
+amended: 2026-12-07T09:28:16
 ---
 
 # Directory
@@ -94,8 +94,8 @@ amended: 2026-12-07T08:48:27
 - [[@Schneider2017-bz|Preparing Students For Future Learning With Mixed Reality Interfaces]]
 - [[@Martin2017-cv|Skill Builders And The Evolution Of National Vocational Training Systems]]
 - [[@Bundgaard2017-am|Constructing Dialogues - On Architectural Potentials Of Montage]]
-- [[@Warhurst2017-dx|A New Social Construction Of Skill]]
 - [[@Warhurst2017-dt|A New Social Construction Of Skill]]
+- [[@Warhurst2017-dx|A New Social Construction Of Skill]]
 - [[@Dede2017-ny|Introduction - Virtual, Augmented, And Mixed Realities In Education]]
 - [[@Buntrock2017-pm|Prefabricated Housing In Japan]]
 - [[@Stanley2017-xe|Accreditation And Assessment In Vocational Education And Training]]
@@ -366,6 +366,8 @@ amended: 2026-12-07T08:48:27
 - [[@Braverman1974-fu|The “Middle Layers” Of Employment]]
 ### 1973
 - [[@Geertz1973-vm|Thick Description - Towards An Interpretive Theory Of Culture]]
+### 1970
+- [[@Knowles1970-yh|What Is Andragogy?]]
 ## 1940-1949
 ### 1949
 - [[@Merton1949-hs|On Sociological Theories Of The Middle Range]]
