@@ -18,6 +18,7 @@ category:
 [[@Cianciolo2006-vt|Tacit Knowledge, Practical Intelligence, And Expertise]]
 [[@Engestrom1987-gi|Learning By Expanding]]
 [[@Engestrom2008-wp|From Teams To Knots]]
+[[@Ericsson2018-ln|The Cambridge Handbook Of Expertise And Expert Performance]]
 [[@Huxley1887-mi|Technical Education]]
 [[@Kalantzis2012-bi|Knowledge And Learning]]
 [[@Kalantzis2012-hd|Learning For Work]]

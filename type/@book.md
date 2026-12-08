@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-08T09:32:05
+amended: 2026-12-08T09:38:24
 ---
 
 # Directory
@@ -167,6 +167,7 @@ amended: 2026-12-08T09:32:05
 - [[@Keynes2018-kw|The General Theory Of Employment, Interest, And Money]]
 - [[@Creswell2018-hv|Research Design - Qualitative, Quantitative, And Mixed Methods Approaches]]
 - [[@Bell2018-cz|Doing Your Research Project - A Guide For First-Time Researchers]]
+- [[@Ericsson2018-ln|The Cambridge Handbook Of Expertise And Expert Performance]]
 - [[@Mazzucato2018-em|The Entrepreneurial State - Debunking Public Vs. Private Sector Myths]]
 - [[@Addis2018-be|Education And Expertise]]
 - [[@Aitchison2018-cw|Prefab Housing And The Future Of Building - Product To Process]]
