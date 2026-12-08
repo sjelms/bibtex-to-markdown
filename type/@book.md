@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-08T09:04:39
+amended: 2026-12-08T09:07:12
 ---
 
 # Directory
@@ -342,6 +342,7 @@ amended: 2026-12-08T09:04:39
 - [[@Warhurst2004-qq|The Skills That Matter]]
 - [[@Goldratt2004-gr|The Goal - A Process Of Ongoing Improvement]]
 ### 2003
+- [[@Stevenson2003-ld|Developing Vocational Expertise - Principles And Issues In Vocational Education]]
 - [[@Woodford2003-fj|Interest And Prices - Foundations Of A Theory Of Monetary Policy]]
 - [[@Pierce2003-rn|Behavior Analysis And Learning]]
 ### 2002
