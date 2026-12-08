@@ -13,6 +13,7 @@ tags:
   - _BibTex-to-MD-Git
   - VET-TVET
   - EPubs-Books
+  - Vocational-Expertise
   - VET
   - Workplace-Learning
   - Knowledge-Skill-Acquisition
