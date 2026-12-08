@@ -20,4 +20,5 @@ category:
 [[@Li2025-yj|How Do Workforce Adaptability And Reskilling Initiatives Drive Innovations]]
 [[@Loosemore1999-ne|A Grounded Theory Of Construction Crisis Management]]
 [[@Pan2011-ks|Demystifying The Cost Barriers To Offsite Construction In The UK]]
+[[@Wilkins2011-wt|Construction Workers’ Perceptions Of Health And Safety Training Programmes]]
 [[@Zhou2023-nw|How The Reliability Of External Competences Shapes The Modularization Strategies Of Industrialized Construction Firms]]

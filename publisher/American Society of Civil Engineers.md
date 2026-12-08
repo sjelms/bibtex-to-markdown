@@ -12,6 +12,7 @@ category:
 ### Content:
 [[@Alsharef2020-ej|Construction Safety Training]]
 [[@Assaad2022-zl|The Impact Of Offsite Construction On The Workforce]]
+[[@Bader2024-kq|VR-Based Safety Training Program For High-Rise Construction Integrating Kolb’s Learning Model And The Behaviorist Learning Theory]]
 [[@Han2008-cd|Critical Issues And Possible Solutions For Motivating Foreign Construction Workers]]
 [[@Hegazy2013-dm|Hands-On Exercise For Enhancing Students’ Construction Management Skills]]
 [[@Kim2020-fo|Dynamic Modeling For Analyzing Impacts Of Skilled Labor Shortage On Construction Project Management]]

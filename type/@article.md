@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-08T10:41:30
+amended: 2026-12-08T11:25:07
 ---
 
 # Directory
@@ -307,6 +307,7 @@ amended: 2026-12-08T10:41:30
 - [[@Poortman2011-zl|Apprenticeship - From Learning Theory To Practice]]
 - [[@Rouse2011-ps|Employing Kirkpatrick's Evaluation Framework To Determine The Effectiveness Of Health Information Management Courses And Programs]]
 - [[@Dubberly2011-yu|Design As Learning—Or “Knowledge Creation”—The SECI Model]]
+- [[@Wilkins2011-wt|Construction Workers’ Perceptions Of Health And Safety Training Programmes]]
 - [[@Sakulku2011-lp|The Impostor Phenomenon]]
 - [[@Goffin2011-sn|Tacit Knowledge, Lessons Learnt, And New Product Development]]
 - [[@VanLehn2011-cd|The Relative Effectiveness Of Human Tutoring, Intelligent Tutoring Systems, And Other Tutoring Systems]]

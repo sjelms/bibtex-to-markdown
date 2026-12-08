@@ -1,6 +1,6 @@
 ---
 type: "[[@inproceedings]]"
-amended: 2026-12-08T10:41:30
+amended: 2026-12-08T11:25:07
 ---
 
 # Directory
@@ -9,6 +9,7 @@ amended: 2026-12-08T10:41:30
 - [[@Solin2025-au|A Global Review Of Modern Methods Of Construction (MMC) Workforce Training]]
 - [[@Ilbeigi2025-oo|An AI-Enhanced System To Integrate Unstructured Observations With Formal Engineering Education - An NSF RITEL Project]]
 ### 2024
+- [[@Bader2024-kq|VR-Based Safety Training Program For High-Rise Construction Integrating Kolb’s Learning Model And The Behaviorist Learning Theory]]
 - [[@Dudhee2024-om|Artificial Intelligence-Enhanced Virtual Reality For Health And Safety Training In Construction]]
 ### 2021
 - [[@Kyriacou2021-iu|Learning To Work In A Materials Recovery Facility - Can Humans And Machines Learn From Each Other?]]
