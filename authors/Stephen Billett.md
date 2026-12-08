@@ -33,6 +33,7 @@ aliases:
 [[@Billett2011-kx|Vocational Education]]
 [[@Billett2012-xz|Explaining Innovation At Work]]
 [[@Billett2014-wf|Mimetic Learning At Work]]
+[[@Billett2018-ui|Developing Occupational Expertise Through Everyday Work Activities And Interactions]]
 [[@Billett2019-so|Vocational Education And The Individual]]
 [[@Goller2014-jx|Agentic Behaviour At Work]]
 [[@Halttunen2014-de|Promoting, Assessing, Recognizing And Certifying Lifelong Learning]]
@@ -85,6 +86,8 @@ aliases:
 ![[@Billett2012-xz]]
 
 ![[@Billett2014-wf]]
+
+![[@Billett2018-ui]]
 
 ![[@Billett2019-so]]
 

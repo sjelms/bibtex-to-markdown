@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-08T09:42:07
+amended: 2026-12-08T10:19:24
 ---
 
 # Directory
@@ -89,6 +89,7 @@ amended: 2026-12-08T09:42:07
 ### 2018
 - [[@Janis2018-ek|A Systematic Literature Review - Human Roles, Competencies And Skills In Industry 4.0]]
 - [[@Stephenson2018-vj|In Search Of The Average Craftsman - Understanding Skilled Work And Wages In The Early Modern Building Trades And Wider Economy]]
+- [[@Billett2018-ui|Developing Occupational Expertise Through Everyday Work Activities And Interactions]]
 ### 2017
 - [[@Felstead2017-or|Measuring Skills Stock, Job Skills, And Skills Mismatch]]
 - [[@Schneider2017-bz|Preparing Students For Future Learning With Mixed Reality Interfaces]]
@@ -178,6 +179,7 @@ amended: 2026-12-08T09:42:07
 - [[@Warhurst2012-ok|Mapping Knowledge In Work]]
 - [[@Beckett2012-si|Ontological Distinctiveness And The Emergence Of Purposes]]
 - [[@Guile2012-is|Working And Learning In The ‘Knowledgebased’ Creative And Cultural Sector]]
+- [[@Stevenson2012-lo|Vocational Learning]]
 - [[@Ness2012-re|Human Resource Management In The Construction Context - Disappearing Workers In The UK]]
 - [[@Charmaz2012-uu|Qualitative Interviewing And Grounded Theory Analysis]]
 - [[@Kalantzis2012-vw|Introduction]]

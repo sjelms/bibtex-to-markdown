@@ -10,6 +10,7 @@ aliases:
 ## Christian Harteis
 
 ### Content:
+[[@Billett2018-ui|Developing Occupational Expertise Through Everyday Work Activities And Interactions]]
 [[@Fischer2014-dt|Informal Learning In Workplaces]]
 [[@Goller2014-jx|Agentic Behaviour At Work]]
 [[@Goller2014-mf|Employing Agency In Academic Settings]]
@@ -20,6 +21,8 @@ aliases:
 [[@Harteis2014-xv|Discourses On Professional Learning]]
 
 #### Bibliography:
+
+![[@Billett2018-ui]]
 
 ![[@Fischer2014-dt]]
 

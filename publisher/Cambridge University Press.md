@@ -13,6 +13,7 @@ category:
 [[@Ainsworth2021-ss|The Multiple Representations Principle In Multimedia Learning]]
 [[@Babbage1832-uj|On The Economy Of Machinery And Manufactures]]
 [[@Barab2005-dj|Design-Based Research]]
+[[@Billett2018-ui|Developing Occupational Expertise Through Everyday Work Activities And Interactions]]
 [[@Bock2015-ds|Robot-Oriented Design]]
 [[@Bowley1900-yw|Wages In The United Kingdom In The Nineteenth Century]]
 [[@Cianciolo2006-vt|Tacit Knowledge, Practical Intelligence, And Expertise]]
