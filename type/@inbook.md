@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-08T14:39:17
+amended: 2026-12-08T14:49:30
 ---
 
 # Directory
@@ -371,6 +371,9 @@ amended: 2026-12-08T14:39:17
 - [[@Geertz1973-vm|Thick Description - Towards An Interpretive Theory Of Culture]]
 ### 1970
 - [[@Knowles1970-yh|What Is Andragogy?]]
+## 1960-1969
+### 1964
+- [[@Fitts1964-fj|Perceptual-Motor Skill Learning]]
 ## 1940-1949
 ### 1949
 - [[@Merton1949-hs|On Sociological Theories Of The Middle Range]]
