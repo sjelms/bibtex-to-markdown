@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-07T15:04:13
+amended: 2026-12-08T09:04:39
 ---
 
 # Directory
@@ -427,6 +427,7 @@ amended: 2026-12-07T15:04:13
 - [[@Chi2001-nu|Learning From Human Tutoring]]
 - [[@Edwards2001-pi|Factory And Fantasy In Andrew Ure]]
 - [[@Billett2001-zt|Co‐participation - Affordance And Engagement At Work]]
+- [[@Billett2001-ku|Knowing In Practice - Re-Conceptualising Vocational Expertise]]
 - [[@Billett2001-xo|Learning Through Work - Workplace Affordances And Individual Engagement]]
 - [[@Camp2001-nh|Formulating And Evaluating Theoretical Frameworks For Career And Technical Education Research]]
 - [[@Engestrom2001-my|Expansive Learning At Work - Toward An Activity-Theoretical Reconceptualization]]

@@ -14,6 +14,7 @@ aliases:
 [[@Billett1996-pa|Constructing Vocational Knowledge]]
 [[@Billett1999-em|Work As Social Practice]]
 [[@Billett2001-go|A Workplace Curriculum Model]]
+[[@Billett2001-ku|Knowing In Practice]]
 [[@Billett2001-lb|Guided Learning At Work]]
 [[@Billett2001-nj|Learning In The Workplace]]
 [[@Billett2001-qq|Working And Learning]]
@@ -46,6 +47,8 @@ aliases:
 ![[@Billett1999-em]]
 
 ![[@Billett2001-go]]
+
+![[@Billett2001-ku]]
 
 ![[@Billett2001-lb]]
 
