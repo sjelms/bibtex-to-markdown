@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-08T10:39:07
+amended: 2026-12-08T10:41:30
 ---
 
 # Directory
@@ -271,6 +271,7 @@ amended: 2026-12-08T10:39:07
 - [[@Engestrom2004-bz|The New Generation Of Expertise - Seven Theses]]
 ### 2003
 - [[@Elkjaer2003-nm|Social Learning Theory - Learning As Participation In Social Processes]]
+- [[@Stevenson2003-ad|Expertise For The Workplace]]
 ### 2002
 - [[@Beckett2002-tx|Conceptualising Practice In Postmodernity]]
 - [[@Beckett2002-tv|Holism/organicism - Epistemological Implications Of Practice-Based Learning At Work]]
