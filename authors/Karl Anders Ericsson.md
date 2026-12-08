@@ -1,5 +1,5 @@
 ---
-author: "K Anders Ericsson"
+author: "Karl Anders Ericsson"
 institution:
 field:
 type:
@@ -7,7 +7,7 @@ aliases:
   - Ericsson
 ---
 
-## K Anders Ericsson
+## Karl Anders Ericsson
 
 ### Content:
 [[@Cianciolo2006-vt|Tacit Knowledge, Practical Intelligence, And Expertise]]
