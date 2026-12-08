@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-08T14:49:30
+amended: 2026-12-08T16:24:27
 ---
 
 # Directory
@@ -542,6 +542,7 @@ amended: 2026-12-08T14:49:30
 - [[@Sage1973-wn|In Memoriam - Jaime R. Carbonell]]
 ### 1971
 - [[@Campbell1971-dd|Personnel Training And Development]]
+- [[@Williamson1971-le|The Vertical Integration Of Production - Market Failure Considerations]]
 - [[@Abeck1971-vn|US Steel Fabricates Rooms For Florida's Disney World]]
 ### 1970
 - [[@Carbonell1970-ty|AI In CAI - An Artificial-Intelligence Approach To Computer-Assisted Instruction]]

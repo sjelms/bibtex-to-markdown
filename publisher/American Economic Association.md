@@ -15,3 +15,4 @@ category:
 [[@Autor2015-me|Why Are There Still So Many Jobs? The History And Future Of Workplace Automation]]
 [[@Gibbons2004-de|Task-Specific Human Capital]]
 [[@Glaeser2018-bz|The Economic Implications Of Housing Supply]]
+[[@Williamson1971-le|The Vertical Integration Of Production]]
