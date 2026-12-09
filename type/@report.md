@@ -1,6 +1,6 @@
 ---
 type: "[[@report]]"
-amended: 2026-12-08T16:24:27
+amended: 2026-12-09T14:32:51
 ---
 
 # Directory
@@ -10,6 +10,7 @@ amended: 2026-12-08T16:24:27
 - [[@Uejio2026-cx|Expanding Affordable Housing Supply Without Legislation - A Plan For Scaling Community-Owned Housing]]
 - [[@Department-for-Business-Innovation-Science-and-Trade2026-ul|Construction Jobs Plan - Building The Careers That Build Britain]]
 - [[@Rupnik2026-qd|HUD's Past, Present, And Future Role In Accelerating U.s. Offsite Construction For Housing - A Comparative Study And Action Plan]]
+- [[@Ramirez2026-ch|Workforce In Motion - Skills And Pathways To Future Jobs In The United States]]
 - [[@Hawke2026-wb|Potential Pathways To Scale Innovative Construction Methods In California]]
 ### 2025
 - [[@Francis-Devine2025-kg|Youth Unemployment Statistics]]
