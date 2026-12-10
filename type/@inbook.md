@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-10T08:47:28
+amended: 2026-12-10T08:51:53
 ---
 
 # Directory
@@ -248,6 +248,7 @@ amended: 2026-12-10T08:47:28
 - [[@Cianciolo2006-vt|Tacit Knowledge, Practical Intelligence, And Expertise]]
 - [[@Crouch2006-di|Skill Formation Systems]]
 - [[@Gamble2006-hg|Theory And Practice In The Vocational Curriculum]]
+- [[@Young2006-pt|Conceptualising Vocational Knowledge - Some Theoretical Considerations]]
 - [[@Tolbert2006-os|Introduction]]
 - [[@Batt2006-sj|Groups, Teams, And The Division Of Labor - Interdisciplinary Perspectives On The Organization Of Work]]
 - [[@Barley2006-mr|What We Know (And Mostly Don't Know) About Technical Work]]
