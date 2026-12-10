@@ -188,6 +188,6 @@ category:
 [[@Winch1998-ak|The Philosophy Of Human Learning]]
 [[@Winch2011-uh|Skill – A Concept Manufactured In England?]]
 [[@Young2004-fs|Conceptualizing Vocational Knowledge]]
-[[@Young2007-eo|Bringing Knowledge Back In]]
+[[@Young2008-hp|Bringing Knowledge Back In]]
 [[@Yunusa-Kaltungo2023-gv|Risk Modelling Techniques For Occupational Safety And Health Management In Construction]]
 [[@Zhou2023-nw|How The Reliability Of External Competences Shapes The Modularization Strategies Of Industrialized Construction Firms]]

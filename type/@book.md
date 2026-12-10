@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-10T08:07:40
+amended: 2026-12-10T08:16:25
 ---
 
 # Directory
@@ -318,6 +318,7 @@ amended: 2026-12-10T08:07:40
 ### 2008
 - [[@Gardner2008-lx|Multiple Intelligences - New Horizons In Theory And Practice]]
 - [[@Nonaka2008-ts|The Knowledge-Creating Company]]
+- [[@Young2008-hp|Bringing Knowledge Back In - From Social Constructivism To Social Realism In The Sociology Of Education]]
 - [[@Engestrom2008-wp|From Teams To Knots - Activity-Theoretical Studies Of Collaboration And Learning At Work]]
 ### 2007
 - [[@Pursell2007-xe|The Machine In America - A Social History Of Technology]]
@@ -325,7 +326,6 @@ amended: 2026-12-10T08:07:40
 - [[@Koppes2007-et|Historical Perspectives In Industrial And Organizational Psychology]]
 - [[@Klein2007-yo|The Genesis Of Industrial America, 1870-1920]]
 - [[@Eraut2007-dq|The Significance Of Workplace Learning For Individuals, Groups And Organisations]]
-- [[@Young2007-eo|Bringing Knowledge Back In - From Social Constructivism To Social Realism In The Sociology Of Education]]
 - [[@Blyton2007-mf|Key Concepts In Work]]
 - [[@Feynman2007-tl|What Do You Care What Other People Think? Further Adventures Of A Curious Character]]
 ### 2006

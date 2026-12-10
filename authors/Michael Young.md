@@ -17,7 +17,7 @@ aliases:
 [[@Young2001-ct|Contextualising A New Approach To Learning]]
 [[@Young2004-fs|Conceptualizing Vocational Knowledge]]
 [[@Young2006-fl|Knowledge, Curriculum And Qualifications For South African Further Education]]
-[[@Young2007-eo|Bringing Knowledge Back In]]
+[[@Young2008-hp|Bringing Knowledge Back In]]
 
 #### Bibliography:
 
@@ -35,4 +35,4 @@ aliases:
 
 ![[@Young2006-fl]]
 
-![[@Young2007-eo]]
+![[@Young2008-hp]]
