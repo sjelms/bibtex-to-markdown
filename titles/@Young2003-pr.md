@@ -11,6 +11,7 @@ volume: 1
 type: "[[@article]]"
 tags:
   - _BibTex-to-MD-Git
+  - Vygotsky
   - Philosophy-of-Education
   - Economics
   - Labor

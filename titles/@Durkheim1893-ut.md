@@ -8,10 +8,12 @@ aliases:
 type: "[[@book]]"
 tags:
   - _BibTex-to-MD-Git
+  - Philosophy
   - Philosophy-of-Education
   - Economics
   - Labor
   - git-lit
+  - Thesis
 ---
 
 > [!bibliography]
