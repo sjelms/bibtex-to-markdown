@@ -1,5 +1,5 @@
 ---
-author: "Basil Bernstein"
+author: "Basil Bernard Bernstein"
 institution:
 field:
 type:
@@ -7,7 +7,7 @@ aliases:
   - Bernstein
 ---
 
-## Basil Bernstein
+## Basil Bernard Bernstein
 
 ### Content:
 [[@Bernstein1999-cd|Vertical And Horizontal Discourse]]
