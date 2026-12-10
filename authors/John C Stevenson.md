@@ -10,8 +10,14 @@ aliases:
 ## John C Stevenson
 
 ### Content:
+[[@Stevenson2003-ad|Expertise For The Workplace]]
+[[@Stevenson2003-ld|Developing Vocational Expertise]]
 [[@Stevenson2012-lo|Vocational Learning]]
 
 #### Bibliography:
+
+![[@Stevenson2003-ad]]
+
+![[@Stevenson2003-ld]]
 
 ![[@Stevenson2012-lo]]
