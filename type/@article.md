@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-10T07:09:24
+amended: 2026-12-10T07:27:20
 ---
 
 # Directory
@@ -423,6 +423,7 @@ amended: 2026-12-10T07:09:24
 ### 2001
 - [[@Fuller2001-la|Credentialism, Adults And Part-Time Higher Education In The United Kingdom - An Account Of Rising Take Up And Some Implications For Policy]]
 - [[@Stasz2001-io|Assessing Skills For Work - Two Perspectives]]
+- [[@Stevenson2001-uc|Vocational Knowledge And Its Specification]]
 - [[@Glassman2001-cg|Dewey And Vygotsky - Society, Experience, And Inquiry In Educational Practice]]
 - [[@Young2001-ct|Contextualising A New Approach To Learning - Some Comments On Yrjö Engeström's Theory Of Expansive Learning]]
 - [[@Chi2001-nu|Learning From Human Tutoring]]

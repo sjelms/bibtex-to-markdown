@@ -54,6 +54,7 @@ category:
 [[@Reich2015-vb|Dilemmas In Continuing Professional Learning]]
 [[@Roth2016-zl|Perezhivaniein The Light Of The Later Vygotsky’s Spinozist Turn]]
 [[@Schon1995-jh|Knowing-In-Action]]
+[[@Stevenson2001-uc|Vocational Knowledge And Its Specification]]
 [[@Stoller2015-ne|Taylorism And The Logic Of Learning Outcomes]]
 [[@Tummons2024-uq|Learning, Instruction And Assessment In The Workplace]]
 [[@Vygotsky1979-oz|Consciousness As A Problem In The Psychology Of Behavior]]
