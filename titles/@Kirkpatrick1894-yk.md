@@ -12,7 +12,9 @@ type: "[[@article]]"
 tags:
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
+  - Philosophy
   - git-lit
+  - Psychology
 ---
 
 > [!bibliography]
