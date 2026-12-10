@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-10T09:20:21
+amended: 2026-12-10T14:44:53
 ---
 
 # Directory
@@ -310,6 +310,7 @@ amended: 2026-12-10T09:20:21
 - [[@Wing2009-xb|The Visual Handbook Of Building And Remodeling - A Comprehensive Guide To Choosing The Right Materials And Systems For Every Part Of Your Home]]
 - [[@Anderson2009-jd|The Longer Long Tail - How Endless Choice Is Creating Unlimited Demand]]
 - [[@Goldin2009-sl|The Race Between Education And Technology]]
+- [[@Klein2009-mn|Streetlights And Shadows - Searching For The Keys To Adaptive Decision Making]]
 - [[@Akerlof2009-zw|Animal Spirits - How Human Psychology Drives The Economy, And Why It Matters For Global Capitalism]]
 - [[@Robinson2009-ed|The Element - How Finding Your Passion Changes Everything]]
 - [[@Ford2009-nu|The Lights In The Tunnel - Automation, Accelerating Technology And The Economy Of The Future]]
