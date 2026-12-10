@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-10T08:55:01
+amended: 2026-12-10T09:19:03
 ---
 
 # Directory
@@ -544,6 +544,8 @@ amended: 2026-12-10T08:55:01
 ### 1900
 - [[@Bowley1900-yw|Wages In The United Kingdom In The Nineteenth Century - Notes For The Use Of Students Of Social And Economic Questions]]
 ## 1890-1899
+### 1893
+- [[@Durkheim1893-ut|The Division Of Labour In Society]]
 ### 1892
 - [[@Doyle1892-fj|The Adventures Of Sherlock Holmes]]
 ## 1880-1889
