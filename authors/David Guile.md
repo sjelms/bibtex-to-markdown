@@ -41,6 +41,7 @@ aliases:
 [[@Guile2019-co|The Wiley Handbook Of Vocational Education And Training]]
 [[@Guile2019-hk|VET, Expertise, And Work]]
 [[@Guile2019-mh|Introduction To The Handbook]]
+[[@Hager2019-ba|VET, HRD, And Workplace Learning]]
 [[@Hoeve2019-ip|Innovative Work-Based Learning For Responsive Vocational Education And Training (VET)]]
 [[@Livingstone2012-rc|The Knowledge Economy And Lifelong Learning]]
 [[@Oliver2019-uk|Political Economy Of Vocational Education And Training]]
@@ -114,6 +115,8 @@ aliases:
 ![[@Guile2019-hk]]
 
 ![[@Guile2019-mh]]
+
+![[@Hager2019-ba]]
 
 ![[@Hoeve2019-ip]]
 

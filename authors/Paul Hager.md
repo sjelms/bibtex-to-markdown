@@ -25,6 +25,7 @@ aliases:
 [[@Hager2012-dh|Practice, Learning And Change]]
 [[@Hager2012-vm|Practice As A Key Idea In Understanding Work-Based Learning]]
 [[@Hager2013-ey|Theories Of Workplace Learning]]
+[[@Hager2019-ba|VET, HRD, And Workplace Learning]]
 [[@Hager2019-ui|The Emergence Of Complexity]]
 
 #### Bibliography:
@@ -58,5 +59,7 @@ aliases:
 ![[@Hager2012-vm]]
 
 ![[@Hager2013-ey]]
+
+![[@Hager2019-ba]]
 
 ![[@Hager2019-ui]]

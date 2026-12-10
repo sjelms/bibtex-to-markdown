@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-10T08:21:19
+amended: 2026-12-10T08:22:10
 ---
 
 # Directory
@@ -84,6 +84,7 @@ amended: 2026-12-10T08:21:19
 - [[@Stuart2019-wg|The Industrial Relations Of Training And Development]]
 - [[@Pilz2019-py|Duality And Learning Fields In Vocational Education And Training - Pedagogy, Curriculum, And Assessment]]
 - [[@Wallis2019-hy|Apprenticeship In England]]
+- [[@Hager2019-ba|VET, HRD, And Workplace Learning - Where To From Here?]]
 - [[@Hairstans2019-ei|Core Offsite Manufacture Industry Drivers]]
 - [[@Smith2019-lv|Productivity, Innovation And Disruption - A Study Of Offsite Construction In The United States]]
 - [[@Billett2019-so|Vocational Education And The Individual]]

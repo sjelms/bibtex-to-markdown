@@ -58,6 +58,7 @@ aliases:
 [[@Guile2019-co|The Wiley Handbook Of Vocational Education And Training]]
 [[@Guile2019-hk|VET, Expertise, And Work]]
 [[@Guile2019-mh|Introduction To The Handbook]]
+[[@Hager2019-ba|VET, HRD, And Workplace Learning]]
 [[@Hoeve2019-ip|Innovative Work-Based Learning For Responsive Vocational Education And Training (VET)]]
 [[@Lahiff2019-dw|Industrial Standardisation As A Driver For Cross-National Convergence In Training Processes]]
 [[@Lupton2018-ct|The Construction Challenge In Greater Manchester]]
@@ -155,6 +156,8 @@ aliases:
 ![[@Guile2019-hk]]
 
 ![[@Guile2019-mh]]
+
+![[@Hager2019-ba]]
 
 ![[@Hoeve2019-ip]]
 
