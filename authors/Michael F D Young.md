@@ -1,5 +1,5 @@
 ---
-author: "Michael Young"
+author: "Michael F D Young"
 institution:
 field:
 type:
@@ -7,7 +7,7 @@ aliases:
   - Young
 ---
 
-## Michael Young
+## Michael F D Young
 
 ### Content:
 [[@Gamble2006-hg|Theory And Practice In The Vocational Curriculum]]

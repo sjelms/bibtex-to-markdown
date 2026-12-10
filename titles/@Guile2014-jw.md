@@ -2,7 +2,7 @@
 title: Professional Knowledge And Professional Practice As Continuous Recontextualisation - A Social Practice Perspective
 year: 2014
 author - 1: "[[David Guile]]"
-editor - 1: "[[Michael Young]]"
+editor - 1: "[[Michael F D Young]]"
 editor - 2: "[[Johan Muller]]"
 key: "[[@Guile2014-jw]]"
 booktitle: Knowledge, Expertise and the Professions

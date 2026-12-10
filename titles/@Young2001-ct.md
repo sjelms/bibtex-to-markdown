@@ -1,7 +1,7 @@
 ---
 title: Contextualising A New Approach To Learning - Some Comments On Yrjö Engeström's Theory Of Expansive Learning
 year: 2001
-author - 1: "[[Michael Young]]"
+author - 1: "[[Michael F D Young]]"
 key: "[[@Young2001-ct]]"
 aliases:
   - Contextualising A New Approach To Learning - Some Comments On Yrjö Engeström's Theory Of Expansive Learning
@@ -18,4 +18,4 @@ tags:
 ---
 
 > [!bibliography]
-> Young, Michael. 2001. "Contextualising a New Approach to Learning: Some comments on Yrjö Engeström's theory of expansive learning." Vol. 14. [[Informa UK Limited]]. http://dx.doi.org/10.1080/713677004
+> Young, Michael F D. 2001. "Contextualising a New Approach to Learning: Some comments on Yrjö Engeström's theory of expansive learning." Vol. 14. [[Informa UK Limited]]. http://dx.doi.org/10.1080/713677004

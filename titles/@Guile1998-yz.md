@@ -2,7 +2,7 @@
 title: Apprenticeship As A Conceptual Basis For A Social Theory Of Learning
 year: 1998
 author - 1: "[[David Guile]]"
-author - 2: "[[Michael Young]]"
+author - 2: "[[Michael F D Young]]"
 key: "[[@Guile1998-yz]]"
 aliases:
   - Apprenticeship As A Conceptual Basis For A Social Theory Of Learning
@@ -27,4 +27,4 @@ tags:
 ---
 
 > [!bibliography]
-> Guile, David, Michael Young. 1998. "Apprenticeship as a conceptual basis for a social theory of learning." Vol. 50. [[Informa UK Limited]]. http://dx.doi.org/10.1080/13636829800200044
+> Guile, David, Michael F D Young. 1998. "Apprenticeship as a conceptual basis for a social theory of learning." Vol. 50. [[Informa UK Limited]]. http://dx.doi.org/10.1080/13636829800200044

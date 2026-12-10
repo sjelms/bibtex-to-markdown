@@ -1,7 +1,7 @@
 ---
 title: Conceptualizing Vocational Knowledge - Some Theoretical Considerations
 year: 2004
-author - 1: "[[Michael Young]]"
+author - 1: "[[Michael F D Young]]"
 editor - 1: "[[Alison Fuller]]"
 editor - 2: "[[Anne Munro]]"
 editor - 3: "[[Helen Rainbird]]"
@@ -31,4 +31,4 @@ tags:
 ---
 
 > [!bibliography]
-> Young, Michael. 2004. "Conceptualizing Vocational Knowledge: Some Theoretical Considerations." [[Routledge]]. https://www.taylorfrancis.com/chapters/edit/10.4324/9780203571644-18/conceptualizing-vocational-knowledge-michael-young
+> Young, Michael F D. 2004. "Conceptualizing Vocational Knowledge: Some Theoretical Considerations." [[Routledge]]. https://www.taylorfrancis.com/chapters/edit/10.4324/9780203571644-18/conceptualizing-vocational-knowledge-michael-young
