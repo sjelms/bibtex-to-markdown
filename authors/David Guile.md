@@ -49,6 +49,7 @@ aliases:
 [[@Spinuzzi2019-aa|Fourth-Generation Activity Theory]]
 [[@Stuart2019-wg|The Industrial Relations Of Training And Development]]
 [[@Warhurst2012-ok|Mapping Knowledge In Work]]
+[[@Wheelahan2019-ko|Knowledge, Competence, And Vocational Education]]
 
 #### Bibliography:
 
@@ -129,3 +130,5 @@ aliases:
 ![[@Stuart2019-wg]]
 
 ![[@Warhurst2012-ok]]
+
+![[@Wheelahan2019-ko]]

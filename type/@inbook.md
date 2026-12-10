@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-10T08:17:58
+amended: 2026-12-10T08:21:19
 ---
 
 # Directory
@@ -78,6 +78,7 @@ amended: 2026-12-10T08:17:58
 - [[@Broad2019-rn|Capturing The Elusive - How Vocational Teachers Develop And Sustain Their Expertise]]
 - [[@Lessing2019-jp|Industrialised House Building - Concepts And Its Application In Sweden]]
 - [[@Simu2019-by|A Test Platform Of Viable Methods To Improve Production And Learning On Construction Sites]]
+- [[@Wheelahan2019-ko|Knowledge, Competence, And Vocational Education]]
 - [[@Busemeyer2019-jx|The Politics Of Vocational Training]]
 - [[@Saunders2019-ko|Understanding Research Philosophy And Approaches To Theory Development]]
 - [[@Stuart2019-wg|The Industrial Relations Of Training And Development]]
@@ -95,8 +96,8 @@ amended: 2026-12-10T08:17:58
 - [[@Schneider2017-bz|Preparing Students For Future Learning With Mixed Reality Interfaces]]
 - [[@Martin2017-cv|Skill Builders And The Evolution Of National Vocational Training Systems]]
 - [[@Bundgaard2017-am|Constructing Dialogues - On Architectural Potentials Of Montage]]
-- [[@Warhurst2017-dt|A New Social Construction Of Skill]]
 - [[@Warhurst2017-dx|A New Social Construction Of Skill]]
+- [[@Warhurst2017-dt|A New Social Construction Of Skill]]
 - [[@Dede2017-ny|Introduction - Virtual, Augmented, And Mixed Realities In Education]]
 - [[@Buntrock2017-pm|Prefabricated Housing In Japan]]
 - [[@Stanley2017-xe|Accreditation And Assessment In Vocational Education And Training]]

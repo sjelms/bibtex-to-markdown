@@ -12,3 +12,4 @@ category:
 ### Content:
 [[@Busemeyer2019-jx|The Politics Of Vocational Training]]
 [[@Oliver2019-uk|Political Economy Of Vocational Education And Training]]
+[[@Wheelahan2019-ko|Knowledge, Competence, And Vocational Education]]

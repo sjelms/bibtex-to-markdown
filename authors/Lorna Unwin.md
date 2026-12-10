@@ -68,6 +68,7 @@ aliases:
 [[@Unwin2008-pi|Exploring The Dangers And Benefits Of The Uk’s Permissive Competence-Based Approach]]
 [[@Unwin2017-vo|Employer-Led In-Work Training And Skill Formation]]
 [[@Unwin2017-yf|From Craftsmanship And Novices To 3D Printing And An Ageing Workforce – Is Vocational Education And Training (VET) Research Keeping Pace With Change As Well As Continuity In Work?]]
+[[@Wheelahan2019-ko|Knowledge, Competence, And Vocational Education]]
 
 #### Bibliography:
 
@@ -174,3 +175,5 @@ aliases:
 ![[@Unwin2017-vo]]
 
 ![[@Unwin2017-yf]]
+
+![[@Wheelahan2019-ko]]
