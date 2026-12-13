@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-13T10:12:59
+amended: 2026-12-13T10:20:49
 ---
 
 # Directory
@@ -527,6 +527,7 @@ amended: 2026-12-13T10:12:59
 - [[@Finkelstein1982-sv|What Is Not Measurable, Make Measurable]]
 ### 1981
 - [[@Reingold1981-cb|Tidier Drawings Of Trees]]
+- [[@Martin1981-bf|Needed - A New Paradigm For Liberal Education]]
 ### 1980
 - [[@Lakoff1980-br|Conceptual Metaphor In Everyday Language]]
 ## 1970-1979

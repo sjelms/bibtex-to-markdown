@@ -67,6 +67,7 @@ category:
 [[@Leoni2012-ml|Workplace Design, Complementarities Among Work Practices, And The Formation Of Key Competencies]]
 [[@Littler1982-yt|Bravermania And Beyond]]
 [[@Malloch2011-nf|The SAGE Handbook Of Workplace Learning]]
+[[@Martin1981-bf|Needed]]
 [[@Martin_Kilduff2024-nr|Where's The Theory Contribution? An Answer In Four Parts]]
 [[@Mayring2021-ud|Qualitative Content Analysis]]
 [[@Miles2013-dz|Qualitative Data Analysis]]
