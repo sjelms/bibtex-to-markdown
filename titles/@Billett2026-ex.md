@@ -13,7 +13,6 @@ tags:
   - VET-TVET
   - _BibTex-to-MD-Git
   - ePub
-  - RNIB
   - Workplace-Learning
   - VET
   - Knowledge-Skill-Acquisition
