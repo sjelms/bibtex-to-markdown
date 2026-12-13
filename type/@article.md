@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-13T09:21:54
+amended: 2026-12-13T09:37:03
 ---
 
 # Directory
@@ -380,6 +380,7 @@ amended: 2026-12-13T09:21:54
 - [[@Fuller2005-xm|Learning As Peripheral Participation In Communities Of Practice - A Reassessment Of Key Concepts In Workplace Learning]]
 - [[@Baylor2005-hh|Simulating Instructional Roles Through Pedagogical Agents]]
 - [[@Inkpen2005-zr|Learning Through Alliances - General Motors And NUMMI]]
+- [[@Higgins2005-au|Dewey’s Conception Of Vocation - Existential, Aesthetic, And Educational Implications For Teachers]]
 - [[@Boote2005-kh|Scholars Before Researchers - On The Centrality Of The Dissertation Literature Review In Research Preparation]]
 - [[@Knoblauch2005-ek|Focused Ethnography]]
 - [[@Nonaka2005-ke|The Theory Of The Knowledge-Creating Firm - Subjectivity, Objectivity And Synthesis]]
