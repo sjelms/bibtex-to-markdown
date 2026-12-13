@@ -36,7 +36,16 @@ aliases:
 [[@Billett2014-wf|Mimetic Learning At Work]]
 [[@Billett2018-ui|Developing Occupational Expertise Through Everyday Work Activities And Interactions]]
 [[@Billett2019-so|Vocational Education And The Individual]]
+[[@Billett2026-at|Being Innovative]]
+[[@Billett2026-br|Occupations, Situations And Knowledge Required For Work]]
 [[@Billett2026-ex|Learning Through Work]]
+[[@Billett2026-hs|Personal (Epistemological) Practices At Work]]
+[[@Billett2026-ix|Occupations, Occupational Knowledge And Its Learning]]
+[[@Billett2026-jg|Practice Pedagogies]]
+[[@Billett2026-sc|Learning Through Work]]
+[[@Billett2026-wv|Learning Through Work]]
+[[@Billett2026-yr|Prospects For Learning Through Work]]
+[[@Billett2026-zh|Practice Curriculum]]
 [[@Goller2014-jx|Agentic Behaviour At Work]]
 [[@Halttunen2014-de|Promoting, Assessing, Recognizing And Certifying Lifelong Learning]]
 [[@Harteis2014-go|New Skills For New Jobs]]
@@ -95,7 +104,25 @@ aliases:
 
 ![[@Billett2019-so]]
 
+![[@Billett2026-at]]
+
+![[@Billett2026-br]]
+
 ![[@Billett2026-ex]]
+
+![[@Billett2026-hs]]
+
+![[@Billett2026-ix]]
+
+![[@Billett2026-jg]]
+
+![[@Billett2026-sc]]
+
+![[@Billett2026-wv]]
+
+![[@Billett2026-yr]]
+
+![[@Billett2026-zh]]
 
 ![[@Goller2014-jx]]
 

@@ -1,10 +1,20 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-13T08:51:07
+amended: 2026-12-13T09:04:10
 ---
 
 # Directory
 ## 2020-2029
+### 2026
+- [[@Billett2026-at|Being Innovative]]
+- [[@Billett2026-sc|Learning Through Work]]
+- [[@Billett2026-wv|Learning Through Work]]
+- [[@Billett2026-ix|Occupations, Occupational Knowledge And Its Learning]]
+- [[@Billett2026-br|Occupations, Situations And Knowledge Required For Work]]
+- [[@Billett2026-hs|Personal (Epistemological) Practices At Work]]
+- [[@Billett2026-zh|Practice Curriculum]]
+- [[@Billett2026-jg|Practice Pedagogies]]
+- [[@Billett2026-yr|Prospects For Learning Through Work]]
 ### 2025
 - [[@Shoenfelt2025-op|Frederick Winslow Taylor (1856–1915)]]
 - [[@Burch2025-dg|Walter Van Dyke Bingham (1880–1952)]]
