@@ -1,6 +1,6 @@
 ---
 type: "[[@thesis]]"
-amended: 2026-12-13T07:46:26
+amended: 2026-12-13T07:46:58
 ---
 
 # Directory
