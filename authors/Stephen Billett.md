@@ -17,6 +17,7 @@ aliases:
 [[@Billett2001-ku|Knowing In Practice]]
 [[@Billett2001-lb|Guided Learning At Work]]
 [[@Billett2001-nj|Learning In The Workplace]]
+[[@Billett2001-oi|Expertise At Work]]
 [[@Billett2001-qq|Working And Learning]]
 [[@Billett2001-xo|Learning Through Work]]
 [[@Billett2001-zq|Confronting The Challenges To Improving Attainment In Learning At Work]]
@@ -54,6 +55,8 @@ aliases:
 ![[@Billett2001-lb]]
 
 ![[@Billett2001-nj]]
+
+![[@Billett2001-oi]]
 
 ![[@Billett2001-qq]]
 

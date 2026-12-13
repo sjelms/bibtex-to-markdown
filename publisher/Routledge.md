@@ -45,6 +45,7 @@ category:
 [[@Billett2001-go|A Workplace Curriculum Model]]
 [[@Billett2001-lb|Guided Learning At Work]]
 [[@Billett2001-nj|Learning In The Workplace]]
+[[@Billett2001-oi|Expertise At Work]]
 [[@Billett2001-qq|Working And Learning]]
 [[@Billett2004-vj|Learning Through Work]]
 [[@Bishop2009-co|Constructing Learning]]
