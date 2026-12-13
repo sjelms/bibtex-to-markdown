@@ -12,6 +12,7 @@ tags:
   - EPubs-Books
   - VET-TVET
   - _BibTex-to-MD-Git
+  - Learning-Through-Work
   - ePub
   - Workplace-Learning
   - VET
