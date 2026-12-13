@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-13T09:06:12
+amended: 2026-12-13T09:07:06
 ---
 
 # Directory
@@ -9,7 +9,7 @@ amended: 2026-12-13T09:06:12
 - [[@Billett2026-at|Being Innovative]]
 - [[@Billett2026-sc|Learning Through Work]]
 - [[@Billett2026-wv|Learning Through Work - Personal Processes And Social Contributions]]
-- [[@Billett2026-ix|Occupations, Occupational Knowledge And Its Learning]]
+- [[@Billett2026-ix|Occupations, Occupational Knowledge And Its Learning - Origins And Legacies]]
 - [[@Billett2026-br|Occupations, Situations And Knowledge Required For Work]]
 - [[@Billett2026-hs|Personal (Epistemological) Practices At Work]]
 - [[@Billett2026-zh|Practice Curriculum]]
