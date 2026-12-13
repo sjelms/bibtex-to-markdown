@@ -17,6 +17,7 @@ aliases:
 [[@Dewey1927-hm|The Public And Its Problems]]
 [[@Dewey1938-bl|Logic]]
 [[@Dewey1938-kx|Experience And Education]]
+[[@Dewey1946-it|Problems Of Men]]
 
 #### Bibliography:
 
@@ -33,3 +34,5 @@ aliases:
 ![[@Dewey1938-bl]]
 
 ![[@Dewey1938-kx]]
+
+![[@Dewey1946-it]]

@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-13T09:53:02
+amended: 2026-12-13T10:12:59
 ---
 
 # Directory
@@ -492,6 +492,8 @@ amended: 2026-12-13T09:53:02
 ## 1940-1949
 ### 1949
 - [[@Ryle1949-jc|The Concept Of Mind]]
+### 1946
+- [[@Dewey1946-it|Problems Of Men]]
 ### 1944
 - [[@Polanyi1944-bv|The Great Transformation - The Political And Economic Origins Of Our Time]]
 ### 1941
