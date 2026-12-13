@@ -11,7 +11,7 @@ aliases:
 
 ### Content:
 [[@Argyris1974-nb|Theory In Practice]]
-[[@Schon1984-nn|The Reflective Practitioner]]
+[[@Schon1983-gu|The Reflective Practitioner]]
 [[@Schon1987-om|Educating The Reflective Practitioner]]
 [[@Schon1993-uw|Generative Metaphor]]
 [[@Schon1995-jh|Knowing-In-Action]]
@@ -20,7 +20,7 @@ aliases:
 
 ![[@Argyris1974-nb]]
 
-![[@Schon1984-nn]]
+![[@Schon1983-gu]]
 
 ![[@Schon1987-om]]
 
