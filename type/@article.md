@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-13T08:29:13
+amended: 2026-12-13T08:44:18
 ---
 
 # Directory
@@ -447,6 +447,7 @@ amended: 2026-12-13T08:29:13
 ### 1999
 - [[@Daley1999-dn|Novice To Expert - An Exploration Of How Professionals Learn]]
 - [[@Bernstein1999-cd|Vertical And Horizontal Discourse - An Essay]]
+- [[@Hull1999-mw|What's In A Label?]]
 - [[@Bransford1999-ta|Rethinking Transfer - A Simple Proposal With Multiple Implications]]
 - [[@Mishina1999-sb|Learning By New Experiences - Revisiting The Flying Fortress Learning Curve]]
 - [[@Loosemore1999-ne|A Grounded Theory Of Construction Crisis Management]]
