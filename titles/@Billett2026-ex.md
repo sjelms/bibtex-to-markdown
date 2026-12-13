@@ -12,12 +12,13 @@ tags:
   - EPubs-Books
   - VET-TVET
   - _BibTex-to-MD-Git
-  - Learning-Through-Work
+  - Learning-Through-Work-Billett2026-ex
   - ePub
   - Workplace-Learning
   - VET
   - Knowledge-Skill-Acquisition
   - git-lit
+  - Book-parent
 ---
 
 > [!bibliography]
