@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-13T11:04:58
+amended: 2026-12-13T11:23:28
 ---
 
 # Directory
@@ -264,7 +264,6 @@ amended: 2026-12-13T11:04:58
 - [[@Yin2013-yq|Case Study Research - Design And Methods]]
 ### 2012
 - [[@Anderson2012-mr|Makers - The New Industrial Revolution]]
-- [[@Winch2012-wv|Dimensions Of Expertise - A Conceptual Exploration Of Vocational Knowledge]]
 - [[@Livingstone2012-rc|The Knowledge Economy And Lifelong Learning - A Critical Reader]]
 - [[@Laurillard2012-lh|Teaching As A Design Science - Building Pedagogical Patterns For Learning And Technology]]
 - [[@Goodman2012-np|Observing The User Experience - A Practitioner's Guide To User Research]]
@@ -300,6 +299,7 @@ amended: 2026-12-13T11:04:58
 - [[@Armstrong2011-wm|The Power Of Neurodiversity - Unleashing The Advantages Of Your Differently Wired Brain (Published In Hardcover As Neurodiversity)]]
 ### 2010
 - [[@Bryson2010-zi|At Home - A Short History Of Private Life]]
+- [[@Winch2010-va|Dimensions Of Expertise - A Conceptual Exploration Of Vocational Knowledge]]
 - [[@Guile2010-cq|The Learning Challenge Of The Knowledge Economy]]
 - [[@Bizley2010-ns|Architecture In Detail II]]
 - [[@Hammersley2010-oe|Methodology - Who Needs It?]]
