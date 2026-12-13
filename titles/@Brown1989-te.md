@@ -12,6 +12,7 @@ publisher: "[[Routledge]]"
 type: "[[@inbook]]"
 tags:
   - _BibTex-to-MD-Git
+  - Knowing-Learning
   - Book-child
   - git-lit
   - Knowledge-Skill-Acquisition
