@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-13T08:16:41
+amended: 2026-12-13T08:28:32
 ---
 
 # Directory
@@ -10,6 +10,7 @@ amended: 2026-12-13T08:16:41
 - [[@Zapata2026-tw|Literacies In The Age Of AI - Teaching And Learning In The Digital Era]]
 - [[@Brewis2026-wd|Student London - A New History Of Higher Education In The Capital]]
 - [[@Ongaro2026-lt|A Historical Casebook Of Wage Formation]]
+- [[@Billett2026-ex|Learning Through Work - Practices, Purposes, And Outcomes]]
 ### 2025
 - [[@Frey2025-re|How Progress Ends - Technology, Innovation, And The Fate Of Nations]]
 - [[@Coyle2025-yv|The Measure Of Progress - Counting What Really Matters]]

@@ -36,6 +36,7 @@ aliases:
 [[@Billett2014-wf|Mimetic Learning At Work]]
 [[@Billett2018-ui|Developing Occupational Expertise Through Everyday Work Activities And Interactions]]
 [[@Billett2019-so|Vocational Education And The Individual]]
+[[@Billett2026-ex|Learning Through Work]]
 [[@Goller2014-jx|Agentic Behaviour At Work]]
 [[@Halttunen2014-de|Promoting, Assessing, Recognizing And Certifying Lifelong Learning]]
 [[@Harteis2014-go|New Skills For New Jobs]]
@@ -93,6 +94,8 @@ aliases:
 ![[@Billett2018-ui]]
 
 ![[@Billett2019-so]]
+
+![[@Billett2026-ex]]
 
 ![[@Goller2014-jx]]
 

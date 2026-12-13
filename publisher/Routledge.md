@@ -48,6 +48,7 @@ category:
 [[@Billett2001-oi|Expertise At Work]]
 [[@Billett2001-qq|Working And Learning]]
 [[@Billett2004-vj|Learning Through Work]]
+[[@Billett2026-ex|Learning Through Work]]
 [[@Bishop2009-co|Constructing Learning]]
 [[@Bizley2010-ns|Architecture In Detail II]]
 [[@Brockmann2011-xs|Knowledge, Skills, And Competence In The European Labour Market]]
