@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-13T09:44:52
+amended: 2026-12-13T09:53:02
 ---
 
 # Directory
@@ -510,6 +510,7 @@ amended: 2026-12-13T09:44:52
 - [[@Brown1989-lt|Situated Cognition And The Culture Of Learning]]
 - [[@Rehm1989-cc|Emancipatory Vocational Education - Pedagogy For The Work Of Individuals And Society]]
 ### 1988
+- [[@Vandenberg1988-eq|Knowledge In Schooling]]
 - [[@Baldwin1988-bg|Transfer Of Training - A Review And Directions For Future Research]]
 ### 1987
 - [[@Bartel1987-bu|The Comparative Advantage Of Educated Workers In Implementing New Technology]]
