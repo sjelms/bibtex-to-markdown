@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-13T09:37:03
+amended: 2026-12-13T09:44:52
 ---
 
 # Directory
@@ -508,6 +508,7 @@ amended: 2026-12-13T09:37:03
 - [[@Lagemann1989-vu|The Plural Worlds Of Educational Research]]
 - [[@Greeno1989-yz|A Perspective On Thinking]]
 - [[@Brown1989-lt|Situated Cognition And The Culture Of Learning]]
+- [[@Rehm1989-cc|Emancipatory Vocational Education - Pedagogy For The Work Of Individuals And Society]]
 ### 1988
 - [[@Baldwin1988-bg|Transfer Of Training - A Review And Directions For Future Research]]
 ### 1987
