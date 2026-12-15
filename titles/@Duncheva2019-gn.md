@@ -12,6 +12,7 @@ tags:
   - _BibTex-to-MD-Git
   - Critical-Realism
   - llm-wiki-workflow
+  - Bricklayer
   - Thesis
   - git-lit
 ---

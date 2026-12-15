@@ -20,6 +20,7 @@ tags:
   - TCOT-2024-Poster
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
+  - Bricklayer
   - Automation
   - AEC
   - Important

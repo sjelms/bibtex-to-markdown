@@ -13,6 +13,7 @@ tags:
   - Construction-4-0
   - Offsite_NBLM
   - _BibTex-to-MD-Git
+  - Bricklayer
   - _New-Literature
   - Skill-demand
   - Labor

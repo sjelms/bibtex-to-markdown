@@ -13,6 +13,7 @@ tags:
   - Braverman
   - RCPSP_Takt_Taylorism
   - _BibTex-to-MD-Git
+  - Bricklayer
   - RNIB
   - AEC
   - PGTA

@@ -11,6 +11,7 @@ type: "[[@report]]"
 tags:
   - _BibTex-to-MD-Git
   - Government-Report
+  - Bricklayer
   - VET
   - Report
   - git-lit

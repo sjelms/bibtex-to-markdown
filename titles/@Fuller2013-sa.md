@@ -13,6 +13,7 @@ tags:
   - llm-wiki-workflow
   - Braverman
   - Marx_Labor
+  - Bricklayer
   - _In-Notion
   - _In-Readwise
   - UCL

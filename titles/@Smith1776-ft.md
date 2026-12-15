@@ -12,6 +12,7 @@ tags:
   - _BibTex-to-MD-Git
   - EPubs-Books
   - Marx_Labor
+  - Bricklayer
   - Economics
   - Politics-and-Society
   - Labor

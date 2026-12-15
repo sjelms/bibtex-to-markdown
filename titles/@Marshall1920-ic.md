@@ -11,6 +11,7 @@ type: "[[@book]]"
 tags:
   - RCPSP_Takt_Taylorism
   - _BibTex-to-MD-Git
+  - Bricklayer
   - Economics
   - Labor
   - git-lit

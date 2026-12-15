@@ -15,6 +15,7 @@ type: "[[@book]]"
 tags:
   - _BibTex-to-MD-Git
   - EPubs-Books
+  - Bricklayer
   - Philosophy-of-Education
   - RNIB
   - ePub

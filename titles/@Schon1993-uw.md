@@ -13,6 +13,7 @@ type: "[[@inbook]]"
 tags:
   - Metaphor-and-Thought
   - _BibTex-to-MD-Git
+  - Bricklayer
   - Philosophy-of-Education
   - Psychology
   - Book-child

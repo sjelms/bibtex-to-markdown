@@ -57,6 +57,7 @@ category:
 [[@Sawchuk2013-vn|De-Skilling]]
 [[@Sawchuk2013-zi|The Skills Impasse And An Activity Approach]]
 [[@Schon1993-uw|Generative Metaphor]]
+[[@Stephenson2019-is|The Economic Institutions Of Construction In London After The Great Fire]]
 [[@Vindrola-Padros2021-by|Rapid Ethnographies]]
 [[@Wallis2019-hy|Apprenticeship In England]]
 [[@Wenger1999-mt|Communities Of Practice]]

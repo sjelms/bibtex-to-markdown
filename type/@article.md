@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-15T10:25:03
+amended: 2026-12-15T10:32:41
 ---
 
 # Directory
@@ -134,6 +134,7 @@ amended: 2026-12-15T10:25:03
 - [[@Bishop2020-ox|Firm Size And Workplace Learning Processes - A Study Of The Restaurant Sector]]
 - [[@Hall2020-iw|Mirror-Breaking Strategies To Enable Digital Manufacturing In Silicon Valley Construction Firms - A Comparative Case Study]]
 - [[@Lerner2020-pg|An Immersive Multi-User Virtual Reality For Emergency Simulation Training - Usability Study]]
+- [[@Daniel2020-zk|Apprenticeship For Craftspeople In The Construction Industry - A State-Of-The-Art Review]]
 - [[@Forcael2020-gi|Construction 4.0 - A Literature Review]]
 - [[@Minooei2020-uz|Young Talent Motivations To Pursue Craft Careers In Construction - The Theory Of Planned Behavior]]
 - [[@Vinayan2020-md|Upskilling And Reskilling The Workforce Via Industry Driven Technical And Vocational Education And Training - Strategies To Initiate Industry/institution Partnership In Malaysia]]
@@ -170,6 +171,7 @@ amended: 2026-12-15T10:25:03
 - [[@Veile2019-es|Lessons Learned From Industry 4.0 Implementation In The German Manufacturing Industry]]
 - [[@Aliu2019-hy|Examining The Roles Of Human Capital Theory. What Next For Construction Industry?]]
 - [[@Boyd2019-os|Smithian Insights On Automation And The Future Of Work]]
+- [[@Stephenson2019-is|The Economic Institutions Of Construction In London After The Great Fire]]
 - [[@Farnese2019-fw|Managing Knowledge In Organizations - A Nonaka’s SECI Model Operationalization]]
 - [[@Hossain2019-no|Towards Digitizing The Construction Industry - State Of The Art Of Construction 4.0]]
 - [[@Brennan2019-ve|100 Phd Rules Of The Game To Successfully Complete A Doctoral Dissertation]]
@@ -190,6 +192,7 @@ amended: 2026-12-15T10:25:03
 - [[@Avis2018-dc|Socio-Technical Imaginary Of The Fourth Industrial Revolution And Its Implications For Vocational Education And Training - A Literature Review]]
 - [[@Metsamuuronen2018-km|Cognitive–Linguistic And Constructivist Mnemonic Triggers In Teaching Based On Jerome Bruner’s Thinking]]
 - [[@Fleming2018-rg|Methodologies, Methods And Ethical Considerations For Conducting Research In Work-Integrated Learning]]
+- [[@Stephenson2018-ns|‘Real’ Wages? Contractors, Workers, And Pay In London Building Trades, 1650–1800]]
 - [[@Heritage2018-nm|Assessment For Learning As Support For Student Self-Regulation]]
 - [[@Carino2018-pc|Life In This Iconic Mid‑century Suburb Shows How California Dreams Are Shrinking]]
 - [[@Goller2018-oz|Becoming A Nurse Aide - An Investigation Of An Existing Workplace Curriculum In A Nursing Home]]

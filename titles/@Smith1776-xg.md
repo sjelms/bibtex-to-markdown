@@ -11,6 +11,7 @@ type: "[[@inbook]]"
 tags:
   - _BibTex-to-MD-Git
   - EPubs-Books
+  - Bricklayer
   - Economics
   - Politics-and-Society
   - Labor

@@ -14,6 +14,7 @@ tags:
   - Braverman
   - _BibTex-to-MD-Git
   - Marx_Labor
+  - Bricklayer
   - Thesis
   - Labor
   - git-lit

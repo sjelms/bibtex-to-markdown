@@ -1,6 +1,6 @@
 ---
 type: "[[@report]]"
-amended: 2026-12-15T10:25:03
+amended: 2026-12-15T10:32:41
 ---
 
 # Directory
@@ -114,6 +114,7 @@ amended: 2026-12-15T10:25:03
 - [[@Department_for_Communities_and_Local_Government2013-na|English Housing Survey Homes 2011 - Annual Report On England’s Housing Stock, 2011]]
 ### 2012
 - [[@Brynjolfsson2012-jw|Race Against The Machine - How The Digital Revolution Is Accelerating Innovation, Driving Productivity, And Irreversibly Transforming Employment And The Economy]]
+- [[@Ukces2012-bu|Construction, Building Services Engineering And Planning - Sector Skills Assessment 2012]]
 ### 2011
 - [[@Felstead2011-az|Praxis - Working To Learn, Learning To Work]]
 - [[@Galor2011-hq|Inequality, Human Capital Formation And The Process Of Development]]

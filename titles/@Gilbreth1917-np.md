@@ -12,6 +12,7 @@ type: "[[@book]]"
 tags:
   - _BibTex-to-MD-Git
   - RCPSP_Takt_Taylorism
+  - Bricklayer
   - ePub
   - Economics
   - Knowledge-Skill-Acquisition

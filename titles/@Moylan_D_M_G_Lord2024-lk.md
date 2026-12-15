@@ -12,6 +12,7 @@ tags:
   - Government-Report
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
+  - Bricklayer
   - _In-Notion
   - _In-Readwise
   - AEC

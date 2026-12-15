@@ -11,6 +11,7 @@ type: "[[@inbook]]"
 tags:
   - Labor-Monopoly-Book
   - _BibTex-to-MD-Git
+  - Bricklayer
   - Book-child
   - ePub
   - Book-physical
