@@ -10,6 +10,7 @@ type: "[[@book]]"
 tags:
   - _BibTex-to-MD-Git
   - RCPSP_Takt_Taylorism
+  - Bricklayer
   - Knowledge-Skill-Acquisition
   - Training
   - git-lit

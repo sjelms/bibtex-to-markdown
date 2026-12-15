@@ -12,6 +12,7 @@ volume: 46
 type: "[[@article]]"
 tags:
   - _BibTex-to-MD-Git
+  - Bricklayer
   - AEC
   - Labor
   - Knowledge-Skill-Acquisition

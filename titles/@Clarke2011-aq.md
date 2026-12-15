@@ -14,6 +14,7 @@ type: "[[@inbook]]"
 tags:
   - _BibTex-to-MD-Git
   - Knowledge-Skills-Competence
+  - Bricklayer
   - Book-child
   - VET
   - Knowledge-Skill-Acquisition

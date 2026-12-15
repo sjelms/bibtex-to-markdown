@@ -17,6 +17,7 @@ tags:
   - Offsite_NBLM
   - _BibTex-to-MD-Git
   - TCOT2026
+  - Bricklayer
   - Labor
   - Skill-demand
   - AEC

@@ -9,6 +9,7 @@ publisher: "[[Harper and Brothers]]"
 type: "[[@book]]"
 tags:
   - _BibTex-to-MD-Git
+  - Bricklayer
   - Politics-and-Society
   - Labor
   - Reader_Obsidian
