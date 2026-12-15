@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-15T10:37:46
+amended: 2026-12-15T10:55:39
 ---
 
 # Directory
@@ -520,6 +520,7 @@ amended: 2026-12-15T10:37:46
 ### 1921
 - [[@Finney1921-nb|A Brief History Of The American Public School - A Genetic Study Of Principles, Practices, And Present Problems]]
 ### 1920
+- [[@Marshall1920-op|Industry And Trade - A Study Of Industral Technique And Business Organization, And Of Their Influences On The Conditions Of Various Classes And Nations]]
 - [[@Marshall1920-ic|Principles Of Economics - An Introductory Volume]]
 ## 1910-1919
 ### 1917
