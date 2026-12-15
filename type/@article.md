@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-15T10:22:43
+amended: 2026-12-15T10:23:32
 ---
 
 # Directory

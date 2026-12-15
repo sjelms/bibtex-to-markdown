@@ -19,6 +19,7 @@ tags:
   - Offsite_NBLM
   - _BibTex-to-MD-Git
   - TCOT2026
+  - Bricklayer
   - AEC
   - Workplace-Learning
   - Skill-demand
