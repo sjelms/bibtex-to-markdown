@@ -17,6 +17,7 @@ tags:
   - EPubs-Books
   - _BibTex-to-MD-Git
   - Knowledge-Skills-Competence
+  - Bricklayer
   - Book-parent
   - Knowledge-Skill-Acquisition
   - Skill-demand

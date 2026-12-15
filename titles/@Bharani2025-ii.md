@@ -13,6 +13,7 @@ type: "[[@article]]"
 tags:
   - RCPSP_Takt_Taylorism
   - _BibTex-to-MD-Git
+  - Bricklayer
   - Skill-demand
   - Knowledge-Skill-Acquisition
   - git-lit

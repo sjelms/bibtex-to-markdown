@@ -14,6 +14,7 @@ type: "[[@report]]"
 tags:
   - Government-Report
   - _BibTex-to-MD-Git
+  - Bricklayer
   - Report
   - git-lit
   - Labor

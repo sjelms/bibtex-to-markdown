@@ -13,6 +13,7 @@ volume: Housing Research
 type: "[[@report]]"
 tags:
   - _BibTex-to-MD-Git
+  - Bricklayer
   - VET
   - Knowledge-Skill-Acquisition
   - Skill-demand

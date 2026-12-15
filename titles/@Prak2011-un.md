@@ -13,6 +13,7 @@ type: "[[@article]]"
 tags:
   - RLW-1
   - _BibTex-to-MD-Git
+  - Bricklayer
   - git-lit
   - AEC
   - Labor
