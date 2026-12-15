@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-15T10:55:39
+amended: 2026-12-15T15:39:51
 ---
 
 # Directory
@@ -86,6 +86,7 @@ amended: 2026-12-15T10:55:39
 - [[@Aurini2021-vc|The How To Of Qualitative Research]]
 - [[@Williamson2021-sz|Case Studies In Retrofitting Suburbia - Urban Design Strategies For Urgent Challenges]]
 - [[@Lee2021-dp|AI 2041 - Ten Visions For Our Future]]
+- [[@Beddiar2021-sz|Construction Hors-Site - Dfma, Modulaire, BIM - L'industrialisation Du Bâtiment]]
 - [[@Crawford2021-ae|The Atlas Of AI - Power, Politics, And The Planetary Costs Of Artificial Intelligence]]
 - [[@Boltanski2021-jq|On Justification - Economies Of Worth]]
 - [[@Mazzucato2021-ht|Mission Economy - A Moonshot Guide To Changing Capitalism]]
