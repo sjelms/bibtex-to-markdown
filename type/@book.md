@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-17T08:11:14
+amended: 2026-12-17T08:44:42
 ---
 
 # Directory
@@ -452,6 +452,7 @@ amended: 2026-12-17T08:11:14
 - [[@Chandler1977-lw|The Visible Hand - The Managerial Revolution In American Business]]
 - [[@Friedman1977-mf|Industry And Labour - Class Struggle At Work And Monopoly Capitalism]]
 ### 1976
+- [[@Turner1976-av|Housing By People - Towards Autonomy In Building Environments]]
 - [[@Schumpeter1976-zs|Capitalism, Socialism, And Democracy]]
 - [[@Neisser1976-qv|Cognition And Reality - Principles And Implications Of Cognitive Psychology]]
 ### 1975
@@ -465,6 +466,7 @@ amended: 2026-12-17T08:11:14
 - [[@Berne1973-ik|Games People Play - The Psychology Of Human Relationships]]
 - [[@Thompson1973-ow|Foundations Of Vocational Education - Social And Philosophical Concepts]]
 ### 1972
+- [[@Turner1972-aj|Freedom To Build - Dweller Control Of The Housing Process]]
 - [[@Terkel1972-sg|Working - People Talk About What They Do All Day And How They Feel About What They Do]]
 ### 1971
 - [[@Bandura1971-cl|Psychological Modeling - Conflicting Theories]]
