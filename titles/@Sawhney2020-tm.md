@@ -26,6 +26,7 @@ tags:
   - _Mark-Up
   - _Cataloged
   - git-lit
+  - Book-parent
 ---
 
 > [!bibliography]

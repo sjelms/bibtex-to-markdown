@@ -1,6 +1,6 @@
 ---
 type: "[[@inreference]]"
-amended: 2026-12-16T08:08:29
+amended: 2026-12-17T08:04:46
 ---
 
 # Directory
