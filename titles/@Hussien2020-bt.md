@@ -20,13 +20,13 @@ tags:
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
   - AEC
-  - Cross-Ref-Chapter
   - _In-ClickUp
   - _In-Notion
   - _In-Readwise
   - _Mark-Up
   - _XR-MR-VR-AR
   - git-lit
+  - Book-child
 ---
 
 > [!bibliography]
