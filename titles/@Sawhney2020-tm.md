@@ -22,11 +22,13 @@ tags:
   - AEC-Cited-Lit-for-Jacqui
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
+  - EPubs-Books
   - AEC
   - _Mark-Up
   - _Cataloged
   - git-lit
   - Book-parent
+  - ePub
 ---
 
 > [!bibliography]
