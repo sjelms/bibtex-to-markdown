@@ -1,6 +1,6 @@
 ---
 type: "[[@phdthesis]]"
-amended: 2026-12-26T08:29:20
+amended: 2026-12-26T08:34:18
 ---
 
 # Directory
@@ -45,6 +45,8 @@ amended: 2026-12-26T08:29:20
 - [[@Wang2008-cx|A Quantitative Analysis Of Training Outcomes And Strategies In The Construction Industry]]
 ### 2007
 - [[@Miranda2007-fx|Exploring The Relationship Between New Product Development, Concurrent Engineering, And Project Management To Improve Product Development]]
+### 2006
+- [[@Lessing2006-bg|Industrialised House-Building - Concept And Processes]]
 ### 2002
 - [[@Pryke2002-uc|UK Construction In Transition - Developing A Social Network Approach To The Evaluation Of New Procurement And Management Strategies]]
 ## 1990-1999
