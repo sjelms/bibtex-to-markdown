@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-27T13:48:29
+amended: 2026-12-27T13:52:14
 ---
 
 # Directory
@@ -33,6 +33,7 @@ amended: 2026-12-27T13:48:29
 - [[@Lage2024-kt|Towards A New European Bauhaus—Challenges In Design Education - EAAE Annual Conference—Madrid 2022]]
 - [[@Shewring2024-wm|Theatre Buildings - A Design Guide]]
 - [[@Pilz2024-cr|Informal Learning In Vocational Education And Training - Illuminating An Elusive Concept]]
+- [[@OECD2024-qp|Do Adults Have The Skills They Need To Thrive In A Changing World? Survey Of Adult Skills 2023]]
 - [[@Xiang2024-jj|Novel Technology And Whole-Process Management In Prefabricated Building - Conference Proceedings Of The 5th International Prefabricated Building Seminar On Frontier Technology And Talent Training]]
 - [[@Pink2024-hz|Small Talk - 10 ADHD Lies And How To Stop Believing Them]]
 - [[@Sutton2024-pg|The Friction Project - How Smart Leaders Make The Right Things Easier And The Wrong Things Harder]]

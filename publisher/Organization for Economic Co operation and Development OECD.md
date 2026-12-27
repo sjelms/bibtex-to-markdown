@@ -16,3 +16,4 @@ category:
 [[@OECD2016-ct|Skills Matter]]
 [[@OECD2016-rd|The Survey Of Adult Skills]]
 [[@OECD2020-dl|OECD Skills Studies Strengthening The Governance Of Skills Systems Lessons From Six OECD Countries]]
+[[@OECD2024-qp|Do Adults Have The Skills They Need To Thrive In A Changing World? Survey Of Adult Skills 2023]]
