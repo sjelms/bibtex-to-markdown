@@ -1,12 +1,13 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-27T07:25:57
+amended: 2026-12-27T07:38:28
 ---
 
 # Directory
 ## 2020-2029
 ### 2026
 - [[@Spencer2026-tc|University College London - The Bloomsbury Campus]]
+- [[@McClanahan2026-eb|Beneath The Wage - Tips, Tasks, And Gigs In The Age Of Service Work]]
 - [[@Zapata2026-tw|Literacies In The Age Of AI - Teaching And Learning In The Digital Era]]
 - [[@Brewis2026-wd|Student London - A New History Of Higher Education In The Capital]]
 - [[@Ongaro2026-lt|A Historical Casebook Of Wage Formation]]
@@ -584,5 +585,5 @@ amended: 2026-12-27T07:25:57
 - [[@de-Prony1800-sx|Notice Sur Les Grandes Tables Logarithmiques Et Trigonométriques Calculées, Au Bureau Du Cadastre]]
 ## 1770-1779
 ### 1776
-- [[@Smith1776-zu|An Inquiry Into The Nature And Causes Of The Wealth Of Nations]]
 - [[@Smith1776-oj|An Inquiry Into The Nature And Causes Of The Wealth Of Nations]]
+- [[@Smith1776-zu|An Inquiry Into The Nature And Causes Of The Wealth Of Nations]]
