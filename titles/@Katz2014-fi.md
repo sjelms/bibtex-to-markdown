@@ -18,6 +18,7 @@ tags:
   - Economics
   - Labor
   - git-lit
+  - Future-of-Work
 ---
 
 > [!bibliography]
