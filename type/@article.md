@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-27T13:52:14
+amended: 2026-12-27T15:21:06
 ---
 
 # Directory
@@ -504,6 +504,7 @@ amended: 2026-12-27T13:52:14
 - [[@Bratman1992-ys|Shared Cooperative Activity]]
 ### 1991
 - [[@Stiglitz1991-is|The Invisible Hand And Modern Welfare Economics]]
+- [[@Martin1991-zs|Laboratory For Cognitive Studies Of Work - A Case Study Of The Intellectual Implications Of A New Technology]]
 - [[@Marmot1991-fq|Health Inequalities Among British Civil Servants - The Whitehall II Study]]
 - [[@Welton1991-jd|What's New In The History Of Adult Education]]
 ### 1990

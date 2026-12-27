@@ -69,6 +69,7 @@ category:
 [[@Littler1982-yt|Bravermania And Beyond]]
 [[@Malloch2011-nf|The SAGE Handbook Of Workplace Learning]]
 [[@Martin1981-bf|Needed]]
+[[@Martin1991-zs|Laboratory For Cognitive Studies Of Work]]
 [[@Martin_Kilduff2024-nr|Where's The Theory Contribution? An Answer In Four Parts]]
 [[@Mayring2021-ud|Qualitative Content Analysis]]
 [[@Miles2013-dz|Qualitative Data Analysis]]
