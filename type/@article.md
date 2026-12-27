@@ -1,12 +1,13 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-26T09:31:12
+amended: 2026-12-27T07:25:57
 ---
 
 # Directory
 ## 2020-2029
 ### 2026
 - [[@Johnston2026-bz|On Reality, Experience, And Truth - John Watson's Unpublished Notes On John Dewey]]
+- [[@Paker2026-kx|Predictive Modeling The Past]]
 - [[@Carollo2026-is|Revisiting Adam Smith And The Division Of Labor - New Evidence From U.s. Occupational Data]]
 - [[@Haigh2026-tg|Repositioning Construction Management Education For Construction 5.0 - An Accreditation-Aligned Competency Framework And Review]]
 - [[@Disbeschl2026-gk|'You Can Mix Your Methods, But You Can't Mix Your Paradigms' - A Guide To Ontology And Epistemology For The Confused Researcher]]
@@ -44,6 +45,7 @@ amended: 2026-12-26T09:31:12
 - [[@Schmid2024-tx|Workplace Learning Environment And Participation In Work Communities - A Qualitative Comparison Of Stayers’ And Leavers’ Perceptions And Experiences]]
 - [[@Avis2024-dn|Work-Based Learning - Expansive Learning, Désoeuvrement, Social Justice And VET]]
 - [[@Steinhoff2024-ju|The Universality Of The Machine - Labour Process Theory And The Absorption Of The Skills And Knowledge Of Labour Into Capital]]
+- [[@Atack2024-oe|De-Skilling - Evidence From Late Nineteenth Century American Manufacturing]]
 - [[@Han2024-nc|Smart Multi-Project Scheduling And Multi-Skilled Workforce Assignment For Prefabricated Bathroom Unit Production]]
 - [[@Tummons2024-uq|Learning, Instruction And Assessment In The Workplace - Applying And Augmenting Communities Of Practice Theory]]
 - [[@Rankin2024-wd|Embodied GHG Of Missing Middle - Residential Building Form And Strategies For More Efficient Housing]]
@@ -166,6 +168,7 @@ amended: 2026-12-26T09:31:12
 - [[@Randhawa2019-so|The Role Of Artificial Intelligence In Learning And Professional Development For Healthcare Professionals]]
 - [[@Nassereddine2019-ox|Augmented Reality-Enabled Production Strategy Process]]
 - [[@Shanbari2019-ig|Use Of Video Games To Enhance Construction Management Education]]
+- [[@Atack2019-hy|"Automation" Of Manufacturing In The Late Nineteenth Century - The Hand And Machine Labor Study]]
 - [[@Cale2019-ca|Australian Prison Vocational Education And Training And Returns To Custody Among Male And Female Ex-Prisoners - A Cross-Jurisdictional Study]]
 - [[@Hurtado2019-ie|Adam Smith And Alexis De Tocqueville On The Division Of Labour]]
 - [[@Veile2019-es|Lessons Learned From Industry 4.0 Implementation In The German Manufacturing Industry]]

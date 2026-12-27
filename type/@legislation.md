@@ -1,6 +1,6 @@
 ---
 type: "[[@legislation]]"
-amended: 2026-12-26T09:31:12
+amended: 2026-12-27T07:25:57
 ---
 
 # Directory

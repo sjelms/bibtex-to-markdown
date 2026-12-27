@@ -1,14 +1,14 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-26T09:31:12
+amended: 2026-12-27T07:25:57
 ---
 
 # Directory
 ## 2020-2029
 ### 2026
 - [[@Billett2026-at|Being Innovative - Aligning Learning And Workplace Innovations]]
-- [[@Billett2026-sc|Learning Through Work]]
 - [[@Billett2026-wv|Learning Through Work - Personal Processes And Social Contributions]]
+- [[@Billett2026-sc|Learning Through Work]]
 - [[@Billett2026-ix|Occupations, Occupational Knowledge And Its Learning - Origins And Legacies]]
 - [[@Billett2026-br|Occupations, Situations And Knowledge Required For Work]]
 - [[@Billett2026-hs|Personal (Epistemological) Practices At Work]]
@@ -159,6 +159,7 @@ amended: 2026-12-26T09:31:12
 - [[@Fischer2014-dt|Informal Learning In Workplaces - Understanding Learning Culture As A Challenge For Organizational And Individual Development]]
 - [[@Guile2014-lm|Beyond The Institution Of Apprenticeship - Towards A Social Theory Of Learning As The Production Of Knowledge]]
 - [[@Guile2014-jw|Professional Knowledge And Professional Practice As Continuous Recontextualisation - A Social Practice Perspective]]
+- [[@Katz2014-fi|Technical Change And The Relative Demand For Skilled Labor - The United States In Historical Perspective]]
 - [[@Dawley2014-mv|Situated Learning In Virtual Worlds And Immersive Simulations]]
 - [[@Goller2014-jx|Agentic Behaviour At Work - Crafting Learning Experiences]]
 - [[@Goller2014-mf|Employing Agency In Academic Settings - Doctoral Students Shaping Their Own Experiences]]
