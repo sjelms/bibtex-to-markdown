@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-27T09:28:23
+amended: 2026-12-27T09:48:11
 ---
 
 # Directory
@@ -548,6 +548,7 @@ amended: 2026-12-27T09:28:23
 - [[@Burawoy1978-rm|Toward A Marxist Theory Of The Labor Process - Braverman And Beyond]]
 ### 1977
 - [[@Friedman1977-xo|Responsible Autonomy Versus Direct Control Over The Labour Process]]
+- [[@Flude1977-vq|The Development Of An Occupational Self-Concept And Commitment To An Occupation In A Group Of Skilled Manual Workers]]
 ### 1976
 - [[@Wood1976-cd|The Role Of Tutoring In Problem Solving]]
 - [[@Smith1976-wi|Educational Uses Of The PLATO Computer System]]

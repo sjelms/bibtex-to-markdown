@@ -45,6 +45,7 @@ category:
 [[@Eraut2013-ty|How Researching Learning At Work Can Lead To Tools For Enhancing Learning]]
 [[@Ferry1998-xo|An Inquiry Into Schön's Epistemology Of Practice]]
 [[@Finkelstein1982-sv|What Is Not Measurable, Make Measurable]]
+[[@Flude1977-vq|The Development Of An Occupational Self-Concept And Commitment To An Occupation In A Group Of Skilled Manual Workers]]
 [[@Friedman1977-xo|Responsible Autonomy Versus Direct Control Over The Labour Process]]
 [[@Friese2026-pb|From Coding To Conversation]]
 [[@Fuller2003-gh|Fostering Workplace Learning]]
