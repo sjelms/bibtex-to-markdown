@@ -16,7 +16,7 @@ tags:
   - Kit-of-parts
   - Mass-customization
   - Three-tier-architecture
-  - Construction-4-0
+  - Construction_4IR
   - Offsite_NBLM
   - _BibTex-to-MD-Git
   - AEC

@@ -11,7 +11,7 @@ publisher: "[[Emerald]]"
 volume: 12
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - _BibTex-to-MD-Git
   - Offsite_NBLM
   - AEC

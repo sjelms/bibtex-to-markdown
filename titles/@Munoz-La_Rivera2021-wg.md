@@ -12,7 +12,7 @@ journal: "[[Archives of Computational Methods in Engineering State of the Art Re
 volume: 28
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 00_TO-READ
   - Journal-Articles
   - _BibTex-to-MD-Git

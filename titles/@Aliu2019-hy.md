@@ -11,7 +11,7 @@ publisher: "[[IOP Publishing]]"
 volume: 1378
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - Human-Capital
   - 2_Upgrade-MAY-2023
   - Journal-Articles

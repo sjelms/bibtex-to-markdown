@@ -8,7 +8,7 @@ aliases:
 journal: "[[The New York Times]]"
 type: "[[@misc]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - _BibTex-to-MD-Git
   - AEC
   - Reader_Obsidian

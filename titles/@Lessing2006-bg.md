@@ -11,7 +11,7 @@ publisher: "[[Department of Construction Sciences Lund University]]"
 type: "[[@phdthesis]]"
 tags:
   - _BibTex-to-MD-Git
-  - Construction-4-0
+  - Construction_4IR
   - AEC
   - Thesis
   - git-lit

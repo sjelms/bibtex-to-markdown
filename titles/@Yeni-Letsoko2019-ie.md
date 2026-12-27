@@ -10,7 +10,7 @@ aliases:
   - Industry 4.0 And Its Impact On Skills Development On Built Environment Professionals
 type: "[[@inproceedings]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 2_Upgrade-MAY-2023
   - AEC-Cited-Lit-for-Jacqui
   - _BibTex-to-MD-Git

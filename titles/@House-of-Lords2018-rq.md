@@ -10,7 +10,7 @@ institution: "[[Science and Technology Select Committee]]"
 publisher: "[[Parliament of the United Kingdom]]"
 type: "[[@report]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - Notion-Catalogued
   - _BibTex-to-MD-Git
   - Government-Report

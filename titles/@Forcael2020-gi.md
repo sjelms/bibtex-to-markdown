@@ -14,7 +14,7 @@ publisher: "[[Multidisciplinary Digital Publishing Institute]]"
 volume: 12
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 00_TO-READ
   - Journal-Articles
   - _BibTex-to-MD-Git

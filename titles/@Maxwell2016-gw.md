@@ -13,7 +13,7 @@ institution: "[[University of Alberta]]"
 publisher: "[[University of Alberta Libraries]]"
 type: "[[@inproceedings]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - _BibTex-to-MD-Git
   - Seed-Pending
   - AEC

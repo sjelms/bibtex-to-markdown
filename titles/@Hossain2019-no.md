@@ -13,7 +13,7 @@ volume: 6
 type: "[[@article]]"
 tags:
   - AEC
-  - Construction-4-0
+  - Construction_4IR
   - Notion-Catalogued
   - UCL-Poster-Q1-2023
   - 2_Upgrade-MAY-2023

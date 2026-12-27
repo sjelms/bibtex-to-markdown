@@ -10,7 +10,7 @@ institution: "[[American Institute of Architects]]"
 publisher: "[[American Institute of Architects]]"
 type: "[[@report]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 2_Upgrade-MAY-2023
   - 00_TO-READ
   - 3_Upgrade-OCT-2023

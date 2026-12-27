@@ -12,7 +12,7 @@ aliases:
   - Man And Machine In Industry 4.0
 type: "[[@online]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 2_Upgrade-MAY-2023
   - _BibTex-to-MD-Git
   - _Mark-Up

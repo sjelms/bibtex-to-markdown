@@ -7,7 +7,7 @@ aliases:
   - Factory Of The Future [Keynote Address]
 type: "[[@misc]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 2_Upgrade-MAY-2023
   - 3_Upgrade-OCT-2023
   - AEC-Cited-Lit-for-Jacqui

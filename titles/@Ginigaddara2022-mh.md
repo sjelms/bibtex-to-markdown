@@ -13,7 +13,7 @@ publisher: "[[Emerald]]"
 volume: 27
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - Offsite_NBLM
   - _BibTex-to-MD-Git
   - TCOT2026

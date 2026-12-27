@@ -15,7 +15,7 @@ publisher: "[[MDPI AG]]"
 volume: 15
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
   - Offsite_NBLM

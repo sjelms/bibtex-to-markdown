@@ -9,7 +9,7 @@ aliases:
 institution: "[[Royal Institution of Chartered Surveyors]]"
 type: "[[@report]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 2_Upgrade-MAY-2023
   - 3_Upgrade-OCT-2023
   - AEC-Cited-Lit-for-Jacqui

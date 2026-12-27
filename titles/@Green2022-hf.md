@@ -11,7 +11,7 @@ publisher: "[[Ubiquity Press Ltd]]"
 volume: 3
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - Journal-Articles
   - _BibTex-to-MD-Git
   - llm-wiki-workflow

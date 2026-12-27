@@ -20,7 +20,7 @@ tags:
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
   - Marx_Labor
-  - Construction-4-0
+  - Construction_4IR
   - Knowledge-Skill-Acquisition
   - Workplace-Learning
   - _In-Notion

@@ -13,7 +13,7 @@ institution:
   - "[[Autodesk]]"
 type: "[[@report]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
   - AEC

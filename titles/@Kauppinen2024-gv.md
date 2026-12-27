@@ -11,7 +11,7 @@ journal: "[[Smart and Sustainable Built Environment]]"
 publisher: "[[Emerald]]"
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - BSSC-Seed-Fund-for-AI-Research
   - _BibTex-to-MD-Git
   - llm-wiki-workflow

@@ -9,7 +9,7 @@ aliases:
 institution: "[[Lund University]]"
 type: "[[@phdthesis]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - Offsite_NBLM
   - _BibTex-to-MD-Git
   - Thesis

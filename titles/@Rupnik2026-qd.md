@@ -13,7 +13,7 @@ institution: "[[US Department of Housing and Urban Development]]"
 publisher: "[[United States Department of Housing and Urban Development]]"
 type: "[[@report]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
   - Offsite_NBLM

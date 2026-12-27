@@ -11,7 +11,7 @@ aliases:
 institution: "[[World Economic Forum]]"
 type: "[[@report]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 2_Upgrade-MAY-2023
   - Deloitte-McKinsey-EY-PWC
   - AEC-Cited-Lit-for-Jacqui

@@ -8,7 +8,7 @@ aliases:
   - Factory-Built Housing For Affordability, Efficiency, And Resilience
 type: "[[@online]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - Government-Report
   - _BibTex-to-MD-Git
   - AEC

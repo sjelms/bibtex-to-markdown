@@ -15,7 +15,7 @@ journal: "[[McKinsey and Company Capital Projects and Infrastructure]]"
 publisher: "[[McKinsey]]"
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - Notion-Catalogued
   - UCL-Poster-Q1-2023
   - 2_Upgrade-MAY-2023

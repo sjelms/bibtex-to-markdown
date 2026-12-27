@@ -12,7 +12,7 @@ publisher: "[[Emerald]]"
 volume: 12
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - XR-Reviewed
   - 2_Upgrade-MAY-2023
   - Journal-Articles

@@ -11,7 +11,7 @@ aliases:
 publisher: "[[Studentlitteratur AB]]"
 type: "[[@book]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - _BibTex-to-MD-Git
   - TCOT2026
   - AEC

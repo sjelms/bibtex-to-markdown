@@ -15,7 +15,7 @@ type: "[[@article]]"
 tags:
   - RCPSP_Takt_Taylorism
   - _BibTex-to-MD-Git
-  - Construction-4-0
+  - Construction_4IR
   - Optimization
   - AEC
   - git-lit

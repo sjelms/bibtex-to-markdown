@@ -10,7 +10,7 @@ journal: "[[Construction Management and Economics]]"
 publisher: "[[Informa UK Limited]]"
 type: "[[@article]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - BSSC-Seed-Fund-for-AI-Research
   - _BibTex-to-MD-Git
   - AEC

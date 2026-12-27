@@ -11,7 +11,7 @@ aliases:
 publisher: "[[Association of Researchers in Construction Management ARCOM]]"
 type: "[[@inproceedings]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - AEC-Cited-Lit-for-Jacqui
   - _BibTex-to-MD-Git
   - llm-wiki-workflow

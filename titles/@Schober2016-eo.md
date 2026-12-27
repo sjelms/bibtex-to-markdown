@@ -12,7 +12,7 @@ institution: "[[Roland Berger GmbH]]"
 publisher: "[[Roland Berger]]"
 type: "[[@report]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - 2_Upgrade-MAY-2023
   - 00_TO-READ
   - Deloitte-McKinsey-EY-PWC

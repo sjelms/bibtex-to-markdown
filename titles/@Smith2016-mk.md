@@ -9,7 +9,7 @@ aliases:
 publisher: "[[National Institute of Building Sciences]]"
 type: "[[@online]]"
 tags:
-  - Construction-4-0
+  - Construction_4IR
   - Notion-Catalogued
   - 2_Upgrade-MAY-2023
   - AEC-Cited-Lit-for-Jacqui
