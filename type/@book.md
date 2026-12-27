@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-27T13:44:00
+amended: 2026-12-27T13:48:29
 ---
 
 # Directory
@@ -210,6 +210,7 @@ amended: 2026-12-27T13:44:00
 - [[@Aitchison2016-ok|The Architecture Of Industry - Changing Paradigms In Industrial Building And Planning]]
 - [[@Marmot2016-bk|The Health Gap - The Challenge Of An Unequal World]]
 - [[@Jacobs2016-on|Rethinking Capitalism - Economics And Policy For Sustainable And Inclusive Growth]]
+- [[@OECD2016-ct|Skills Matter - Further Results From The Survey Of Adult Skills]]
 - [[@OECD2016-rd|The Survey Of Adult Skills - Reader's Companion, Second Edition]]
 - [[@Lucas2016-ot|Research Methods For Architecture]]
 - [[@Luckin2016-lp|Intelligence Unleashed - An Argument For AI In Education]]

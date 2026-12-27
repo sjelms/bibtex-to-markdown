@@ -15,6 +15,7 @@ tags:
   - Knowledge-Skill-Acquisition
   - Skill-demand
   - git-lit
+  - Labor
 ---
 
 > [!bibliography]
