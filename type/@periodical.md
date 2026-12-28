@@ -1,6 +1,6 @@
 ---
 type: "[[@periodical]]"
-amended: 2026-12-28T09:49:10
+amended: 2026-12-28T10:03:16
 ---
 
 # Directory

@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-28T09:49:10
+amended: 2026-12-28T10:03:16
 ---
 
 # Directory
@@ -540,6 +540,7 @@ amended: 2026-12-28T09:49:10
 ### 1981
 - [[@Reingold1981-cb|Tidier Drawings Of Trees]]
 - [[@Martin1981-bf|Needed - A New Paradigm For Liberal Education]]
+- [[@Bergen1981-pa|David Samuel Snedden - The Ideology Of Social Efficiency]]
 ### 1980
 - [[@Lakoff1980-br|Conceptual Metaphor In Everyday Language]]
 ## 1970-1979
