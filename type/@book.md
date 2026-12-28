@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-28T10:03:16
+amended: 2026-12-28T13:17:31
 ---
 
 # Directory
@@ -326,6 +326,7 @@ amended: 2026-12-28T10:03:16
 - [[@Gardner2008-lx|Multiple Intelligences - New Horizons In Theory And Practice]]
 - [[@Nonaka2008-ts|The Knowledge-Creating Company]]
 - [[@Young2008-hp|Bringing Knowledge Back In - From Social Constructivism To Social Realism In The Sociology Of Education]]
+- [[@Nijhof2008-hm|Naar 'Nieuwe' Examineringsvormen In Het Mbo]]
 - [[@Engestrom2008-wp|From Teams To Knots - Activity-Theoretical Studies Of Collaboration And Learning At Work]]
 ### 2007
 - [[@Pursell2007-xe|The Machine In America - A Social History Of Technology]]
