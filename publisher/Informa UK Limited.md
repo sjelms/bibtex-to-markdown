@@ -15,6 +15,7 @@ category:
 [[@Avis2022-yt|Anti-Work, TVET And Employer Engagement]]
 [[@Bailenson2008-ye|The Use Of Immersive Virtual Reality In The Learning Sciences]]
 [[@Berger2017-ln|Industrial Renewal In The 21st Century]]
+[[@Biemans2004-kg|Competence-Based VET In The Netherlands]]
 [[@Billett2002-bq|Critiquing Workplace Learning Discourses]]
 [[@Billett2002-ry|Workplace Pedagogic Practices]]
 [[@Billett2004-xi|Building Community Through Social Partnerships Around Vocational Education And Training]]

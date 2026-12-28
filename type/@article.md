@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-27T15:41:36
+amended: 2026-12-28T07:20:53
 ---
 
 # Directory
@@ -400,6 +400,7 @@ amended: 2026-12-27T15:41:36
 ### 2004
 - [[@Hevner2004-zn|Design Science In Information Systems Research]]
 - [[@Elkjaer2004-xt|Organizational Learning - The ‘Third Way’]]
+- [[@Biemans2004-kg|Competence-Based VET In The Netherlands - Background And Pitfalls]]
 - [[@Canipe2004-pn|Kentucky's Moonlight Schools - An Enduring Legacy Of Adult Learning Principles And Practice]]
 - [[@Eraut2004-wa|Informal Learning In The Workplace]]
 - [[@Gibbons2004-de|Task-Specific Human Capital]]
