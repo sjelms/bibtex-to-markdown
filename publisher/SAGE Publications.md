@@ -50,6 +50,7 @@ category:
 [[@Friese2026-pb|From Coding To Conversation]]
 [[@Fuller2003-gh|Fostering Workplace Learning]]
 [[@Galazka2023-sa|The Socio-Materiality Of Dirty Work]]
+[[@Garrison1995-iy|Deweyan Pragmatism And The Epistemology Of Contemporary Social Constructivism]]
 [[@Gherardi2000-cg|Practice-Based Theorizing On Learning And Knowing In Organizations]]
 [[@Glassman2001-cg|Dewey And Vygotsky]]
 [[@Hager2013-ey|Theories Of Workplace Learning]]

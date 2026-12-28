@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-28T09:23:24
+amended: 2026-12-28T09:49:10
 ---
 
 # Directory
@@ -490,6 +490,8 @@ amended: 2026-12-28T09:23:24
 ### 1995
 - [[@Schon1995-jh|Knowing-In-Action - The New Scholarship Requires A New Epistemology]]
 - [[@Wertsch1995-cz|Vygotsky On Learning And Development]]
+- [[@Garrison1995-iy|Deweyan Pragmatism And The Epistemology Of Contemporary Social Constructivism]]
+- [[@Garrison1995-ua|Distinctions, Dualisms, And Deweyan Pragmatism - A Response To David Carr]]
 ### 1994
 - [[@Corbett1994-kx|Knowledge Tracing - Modeling The Acquisition Of Procedural Knowledge]]
 - [[@Bartel1994-wm|Productivity Gains From The Implementation Of Employee Training Programs]]

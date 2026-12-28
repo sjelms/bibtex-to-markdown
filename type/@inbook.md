@@ -1,14 +1,14 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-28T09:23:24
+amended: 2026-12-28T09:49:10
 ---
 
 # Directory
 ## 2020-2029
 ### 2026
 - [[@Billett2026-at|Being Innovative - Aligning Learning And Workplace Innovations]]
-- [[@Billett2026-wv|Learning Through Work - Personal Processes And Social Contributions]]
 - [[@Billett2026-sc|Learning Through Work]]
+- [[@Billett2026-wv|Learning Through Work - Personal Processes And Social Contributions]]
 - [[@Billett2026-ix|Occupations, Occupational Knowledge And Its Learning - Origins And Legacies]]
 - [[@Billett2026-br|Occupations, Situations And Knowledge Required For Work]]
 - [[@Billett2026-hs|Personal (Epistemological) Practices At Work]]
