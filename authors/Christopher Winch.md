@@ -14,6 +14,7 @@ aliases:
 [[@Brockmann2008-fs|Knowledge, Skills, Competence]]
 [[@Brockmann2011-xs|Knowledge, Skills, And Competence In The European Labour Market]]
 [[@Clarke2011-aq|Trade? Job? Or Occupation? The Development Of Occupational Labour Markets For Bricklaying And Lorry Driving]]
+[[@Westerhuis2011-pr|The Meaning Of Competence]]
 [[@Winch1998-ak|The Philosophy Of Human Learning]]
 [[@Winch2010-va|Dimensions Of Expertise]]
 [[@Winch2011-uh|Skill – A Concept Manufactured In England?]]
@@ -27,6 +28,8 @@ aliases:
 ![[@Brockmann2011-xs]]
 
 ![[@Clarke2011-aq]]
+
+![[@Westerhuis2011-pr]]
 
 ![[@Winch1998-ak]]
 

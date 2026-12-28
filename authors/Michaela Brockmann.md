@@ -16,6 +16,7 @@ aliases:
 [[@Brockmann2021-ls|On- And Off-The-Job Training In Apprenticeships In England]]
 [[@Brockmann2023-od|‘Invested’ Partnerships As Key To High Quality Apprenticeship Programmes As Evidenced In On And Off The Job Training]]
 [[@Clarke2011-aq|Trade? Job? Or Occupation? The Development Of Occupational Labour Markets For Bricklaying And Lorry Driving]]
+[[@Westerhuis2011-pr|The Meaning Of Competence]]
 [[@Winch2011-uh|Skill – A Concept Manufactured In England?]]
 
 #### Bibliography:
@@ -31,5 +32,7 @@ aliases:
 ![[@Brockmann2023-od]]
 
 ![[@Clarke2011-aq]]
+
+![[@Westerhuis2011-pr]]
 
 ![[@Winch2011-uh]]

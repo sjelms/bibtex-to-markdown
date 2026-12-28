@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-28T09:03:16
+amended: 2026-12-28T09:10:50
 ---
 
 # Directory
@@ -213,6 +213,7 @@ amended: 2026-12-28T09:03:16
 - [[@Billett2012-xz|Explaining Innovation At Work - A Socio-Personal Account]]
 - [[@Lewis2012-iu|Tacit Knowledge And The Labour Process]]
 ### 2011
+- [[@Westerhuis2011-pr|The Meaning Of Competence]]
 - [[@Winch2011-uh|Skill – A Concept Manufactured In England?]]
 - [[@Russ-Eft2011-xj|Towards A Meta-Theory Of Learning And Performance]]
 - [[@Acemoglu2011-xz|Skills, Tasks And Technologies - Implications For Employment And Earnings]]
