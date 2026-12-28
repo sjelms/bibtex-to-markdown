@@ -11,6 +11,7 @@ aliases:
 
 ### Content:
 [[@Brockmann2008-fs|Knowledge, Skills, Competence]]
+[[@Brockmann2009-nm|Competence And Competency In The EQF And In European VET Systems]]
 [[@Brockmann2011-xs|Knowledge, Skills, And Competence In The European Labour Market]]
 [[@Clarke1996-vq|Skills And The Construction Process]]
 [[@Clarke2005-fc|From Craft To Qualified Building Labour In Britain]]
@@ -21,6 +22,8 @@ aliases:
 #### Bibliography:
 
 ![[@Brockmann2008-fs]]
+
+![[@Brockmann2009-nm]]
 
 ![[@Brockmann2011-xs]]
 

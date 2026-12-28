@@ -1,6 +1,6 @@
 ---
 type: "[[@image]]"
-amended: 2026-12-28T13:17:31
+amended: 2026-12-28T14:02:29
 ---
 
 # Directory

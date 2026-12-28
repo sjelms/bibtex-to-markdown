@@ -18,6 +18,7 @@ category:
 [[@Bishop2017-zt|Context, Agency And Professional Workplace Learning]]
 [[@Bishop2020-ox|Firm Size And Workplace Learning Processes]]
 [[@Brennan2019-ve|100 Phd Rules Of The Game To Successfully Complete A Doctoral Dissertation]]
+[[@Brockmann2009-nm|Competence And Competency In The EQF And In European VET Systems]]
 [[@Chan2007-ad|Productivity Improvements]]
 [[@Daniel2019-pz|Apprenticeship For Craftspeople In The Construction Industry]]
 [[@Darlow2022-gi|Automation In New Zealand's Offsite Construction (OSC)]]
