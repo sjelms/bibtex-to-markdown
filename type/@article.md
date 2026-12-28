@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-28T09:10:50
+amended: 2026-12-28T09:23:24
 ---
 
 # Directory
@@ -460,6 +460,7 @@ amended: 2026-12-28T09:10:50
 - [[@Bransford1999-ta|Rethinking Transfer - A Simple Proposal With Multiple Implications]]
 - [[@Mishina1999-sb|Learning By New Experiences - Revisiting The Flying Fortress Learning Curve]]
 - [[@Loosemore1999-ne|A Grounded Theory Of Construction Crisis Management]]
+- [[@Doolittle1999-mh|Constructivism - The Career And Technical Education Perspective]]
 - [[@Cook1999-yi|Bridging Epistemologies - The Generative Dance Between Organizational Knowledge And Organizational Knowing]]
 - [[@Engestrom1999-cg|Expansive Visibilization Of Work - An Activity-Theoretical Perspective]]
 ### 1998
