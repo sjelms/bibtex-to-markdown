@@ -15,6 +15,7 @@ aliases:
 [[@Brockmann2009-nm|Competence And Competency In The EQF And In European VET Systems]]
 [[@Brockmann2011-xs|Knowledge, Skills, And Competence In The European Labour Market]]
 [[@Clarke2011-aq|Trade? Job? Or Occupation? The Development Of Occupational Labour Markets For Bricklaying And Lorry Driving]]
+[[@Mehaut2011-yj|Savoir – The Organizing Principle Of French VET]]
 [[@Westerhuis2011-pr|The Meaning Of Competence]]
 [[@Winch1998-ak|The Philosophy Of Human Learning]]
 [[@Winch2010-va|Dimensions Of Expertise]]
@@ -31,6 +32,8 @@ aliases:
 ![[@Brockmann2011-xs]]
 
 ![[@Clarke2011-aq]]
+
+![[@Mehaut2011-yj]]
 
 ![[@Westerhuis2011-pr]]
 

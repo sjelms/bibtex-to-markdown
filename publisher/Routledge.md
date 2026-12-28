@@ -148,6 +148,7 @@ category:
 [[@Manase2023-qg|GIS-Based Health And Safety Information Analysis]]
 [[@Manu2023-mr|Handbook Of Construction Safety, Health And Well-Being In The Industry 4.0 Era]]
 [[@Marsick1990-un|Informal And Incidental Learning In The Workplace]]
+[[@Mehaut2011-yj|Savoir – The Organizing Principle Of French VET]]
 [[@Menacere2016-fn|When More Does Not Mean Better]]
 [[@Michelsen2018-zg|Vocational Education In The Nordic Countries]]
 [[@Mokyr2019-dz|The British Industrial Revolution]]

@@ -1,6 +1,6 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-28T14:02:29
+amended: 2026-12-28T14:13:24
 ---
 
 # Directory
@@ -107,8 +107,8 @@ amended: 2026-12-28T14:02:29
 - [[@Schneider2017-bz|Preparing Students For Future Learning With Mixed Reality Interfaces]]
 - [[@Martin2017-cv|Skill Builders And The Evolution Of National Vocational Training Systems]]
 - [[@Bundgaard2017-am|Constructing Dialogues - On Architectural Potentials Of Montage]]
-- [[@Warhurst2017-dt|A New Social Construction Of Skill]]
 - [[@Warhurst2017-dx|A New Social Construction Of Skill]]
+- [[@Warhurst2017-dt|A New Social Construction Of Skill]]
 - [[@Dede2017-ny|Introduction - Virtual, Augmented, And Mixed Realities In Education]]
 - [[@Buntrock2017-pm|Prefabricated Housing In Japan]]
 - [[@Stanley2017-xe|Accreditation And Assessment In Vocational Education And Training]]
@@ -220,6 +220,7 @@ amended: 2026-12-28T14:02:29
 - [[@Rebolledo-Mendez2011-mg|Designing Adaptive Motivational Scaffolding For A Tutoring System]]
 - [[@Clarke2011-aq|Trade? Job? Or Occupation? The Development Of Occupational Labour Markets For Bricklaying And Lorry Driving]]
 - [[@Mulder2011-or|The Concept Of Competence - Blessing Or Curse?]]
+- [[@Mehaut2011-yj|Savoir – The Organizing Principle Of French VET]]
 ### 2010
 - [[@Guile2010-oq|Afterword]]
 - [[@Guile2010-oc|Developing The Mediated Basis Of Learning]]

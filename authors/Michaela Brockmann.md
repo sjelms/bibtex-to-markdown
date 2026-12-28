@@ -17,6 +17,7 @@ aliases:
 [[@Brockmann2021-ls|On- And Off-The-Job Training In Apprenticeships In England]]
 [[@Brockmann2023-od|‘Invested’ Partnerships As Key To High Quality Apprenticeship Programmes As Evidenced In On And Off The Job Training]]
 [[@Clarke2011-aq|Trade? Job? Or Occupation? The Development Of Occupational Labour Markets For Bricklaying And Lorry Driving]]
+[[@Mehaut2011-yj|Savoir – The Organizing Principle Of French VET]]
 [[@Westerhuis2011-pr|The Meaning Of Competence]]
 [[@Winch2011-uh|Skill – A Concept Manufactured In England?]]
 
@@ -35,6 +36,8 @@ aliases:
 ![[@Brockmann2023-od]]
 
 ![[@Clarke2011-aq]]
+
+![[@Mehaut2011-yj]]
 
 ![[@Westerhuis2011-pr]]
 
