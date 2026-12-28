@@ -34,6 +34,7 @@ category:
 [[@Jansson2016-db|Design Management Using Knowledge Innovation And Visual Planning]]
 [[@Marmot1991-fq|Health Inequalities Among British Civil Servants]]
 [[@Melenbrink2020-gr|On-Site Autonomous Construction Robots]]
+[[@Mulder2001-px|Competentieontwikkeling In Organisaties]]
 [[@Nielsen2021-xt|The Integrated Migrant Worker Safety Training Evaluation Model]]
 [[@Omidi2023-mu|Labor Process Theory And Critical HRM]]
 [[@Raeisinafchi2025-eo|Comparing Training Delivery Methods]]
