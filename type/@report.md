@@ -1,6 +1,6 @@
 ---
 type: "[[@report]]"
-amended: 2026-12-28T08:45:22
+amended: 2026-12-28T09:03:16
 ---
 
 # Directory
@@ -130,6 +130,7 @@ amended: 2026-12-28T08:45:22
 - [[@Fuller2003-fs|The Impact Of Informal Learning At Work On Business Productivity]]
 ### 2002
 - [[@Glaeser2002-vs|The Impact Of Zoning On Housing Affordability]]
+- [[@Van-Merrienboer2002-rk|Competenties - Van Complicaties Tot Compromis. Over Schuifjes En Begrenzers]]
 ### 2001
 - [[@Mansfield2001-gz|Linking Vocational Education And Training Standards And Employment Requirements - An International Manual]]
 - [[@Winter2001-it|A Community Guide To Factory-Built Housing]]

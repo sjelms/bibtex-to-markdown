@@ -1,14 +1,14 @@
 ---
 type: "[[@inbook]]"
-amended: 2026-12-28T08:45:22
+amended: 2026-12-28T09:03:16
 ---
 
 # Directory
 ## 2020-2029
 ### 2026
 - [[@Billett2026-at|Being Innovative - Aligning Learning And Workplace Innovations]]
-- [[@Billett2026-sc|Learning Through Work]]
 - [[@Billett2026-wv|Learning Through Work - Personal Processes And Social Contributions]]
+- [[@Billett2026-sc|Learning Through Work]]
 - [[@Billett2026-ix|Occupations, Occupational Knowledge And Its Learning - Origins And Legacies]]
 - [[@Billett2026-br|Occupations, Situations And Knowledge Required For Work]]
 - [[@Billett2026-hs|Personal (Epistemological) Practices At Work]]
@@ -107,8 +107,8 @@ amended: 2026-12-28T08:45:22
 - [[@Schneider2017-bz|Preparing Students For Future Learning With Mixed Reality Interfaces]]
 - [[@Martin2017-cv|Skill Builders And The Evolution Of National Vocational Training Systems]]
 - [[@Bundgaard2017-am|Constructing Dialogues - On Architectural Potentials Of Montage]]
-- [[@Warhurst2017-dx|A New Social Construction Of Skill]]
 - [[@Warhurst2017-dt|A New Social Construction Of Skill]]
+- [[@Warhurst2017-dx|A New Social Construction Of Skill]]
 - [[@Dede2017-ny|Introduction - Virtual, Augmented, And Mixed Realities In Education]]
 - [[@Buntrock2017-pm|Prefabricated Housing In Japan]]
 - [[@Stanley2017-xe|Accreditation And Assessment In Vocational Education And Training]]
