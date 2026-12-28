@@ -1,6 +1,6 @@
 ---
 type: "[[@phdthesis]]"
-amended: 2026-12-28T07:49:55
+amended: 2026-12-28T08:45:22
 ---
 
 # Directory
@@ -52,5 +52,7 @@ amended: 2026-12-28T07:49:55
 ## 1990-1999
 ### 1998
 - [[@Edkins1998-kn|Managing The Design Process In Construction - A Cognitive Approach]]
+### 1997
+- [[@Onstenk1997-ut|Lerend Leren Werken - Brede Vakbekwaamheid En De Integratie Van Leren, Werken En Innoveren]]
 ### 1995
 - [[@Whitston1995-jx|Scientific Management Practice In Britain - A History]]
