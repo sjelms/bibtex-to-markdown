@@ -17,6 +17,7 @@ tags:
   - Philosophy-of-Education
   - VET
   - git-lit
+  - Reader_Obsidian
 ---
 
 > [!bibliography]
