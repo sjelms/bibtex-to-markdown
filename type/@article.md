@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-29T05:50:32
+amended: 2026-12-29T06:28:50
 ---
 
 # Directory
@@ -463,6 +463,7 @@ amended: 2026-12-29T05:50:32
 - [[@Mishina1999-sb|Learning By New Experiences - Revisiting The Flying Fortress Learning Curve]]
 - [[@Loosemore1999-ne|A Grounded Theory Of Construction Crisis Management]]
 - [[@Doolittle1999-mh|Constructivism - The Career And Technical Education Perspective]]
+- [[@Simons1999-fv|Competentieontwikkeling - Van Behaviorisme En Cognitivisme Naar Sociaal-Constructivisme - Epiloog]]
 - [[@Cook1999-yi|Bridging Epistemologies - The Generative Dance Between Organizational Knowledge And Organizational Knowing]]
 - [[@Engestrom1999-cg|Expansive Visibilization Of Work - An Activity-Theoretical Perspective]]
 ### 1998
