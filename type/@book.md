@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2026-12-29T08:19:11
+amended: 2026-12-29T13:58:19
 ---
 
 # Directory
@@ -469,6 +469,7 @@ amended: 2026-12-29T08:19:11
 - [[@Braverman1974-tr|Labor And Monopoly Capital - The Degradation Of Work In The Twentieth Century]]
 ### 1973
 - [[@Berne1973-ik|Games People Play - The Psychology Of Human Relationships]]
+- [[@Beynon1973-om|Working For Ford]]
 - [[@Thompson1973-ow|Foundations Of Vocational Education - Social And Philosophical Concepts]]
 ### 1972
 - [[@Turner1972-aj|Freedom To Build - Dweller Control Of The Housing Process]]
