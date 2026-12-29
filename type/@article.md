@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-28T14:13:24
+amended: 2026-12-29T05:50:32
 ---
 
 # Directory
@@ -417,6 +417,7 @@ amended: 2026-12-28T14:13:24
 - [[@Autor2003-ju|The Skill Content Of Recent Technological Change - An Empirical Exploration]]
 - [[@Kaufman2003-by|ABC Of Learning And Teaching In Medicine - Applying Educational Theory In Practice]]
 - [[@Gallie2003-tj|Skill, Task Discretion, And New Technology - Trends In Britain, 1986-2001]]
+- [[@Klink2003-js|Competencies - The Triumph Of A Fuzzy Concept]]
 - [[@Young2003-pr|Durkheim, Vygotsky And The Curriculum Of The Future]]
 - [[@Thompson2003-ko|Disconnected Capitalism - Or Why Employers Can't Keep Their Side Of The Bargain]]
 - [[@Billett2003-kh|Vocational Curriculum And Pedagogy - An Activity Theory Perspective]]

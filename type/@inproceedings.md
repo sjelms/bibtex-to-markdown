@@ -1,6 +1,6 @@
 ---
 type: "[[@inproceedings]]"
-amended: 2026-12-28T14:13:24
+amended: 2026-12-29T05:50:32
 ---
 
 # Directory
