@@ -1,6 +1,6 @@
 ---
 type: "[[@report]]"
-amended: 2026-12-29T08:16:45
+amended: 2026-12-29T08:19:11
 ---
 
 # Directory
@@ -75,7 +75,7 @@ amended: 2026-12-29T08:16:45
 ### 2018
 - [[@Felstead2018-vq|Productivity In Britain - The Workers’ Perspective—First Findings From The Skills And Employment Survey 2017]]
 - [[@Davies2018-ai|Modern Methods Of Construction - A Forward-Thinking Solution To The Housing Crisis?]]
-- [[@O-Grada2018-bj|Notes On Guilds On The Eve Of The French Revoloution]]
+- [[@O-Grada2018-bj|Notes On Guilds On The Eve Of The French Revolution]]
 - [[@Giffi2018-ag|2018 Deloitte Skills Gap And Future Of Work In Manufacturing Study]]
 - [[@House-of-Lords2018-rq|Off-Site Manufacture For Construction - Building For Change]]
 - [[@Cruz2018-oi|Thorndike Report - A Case For Change]]
