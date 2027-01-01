@@ -1,14 +1,14 @@
 ---
 type: "[[@inbook]]"
-amended: 2027-01-01T09:08:08
+amended: 2027-01-01T13:46:49
 ---
 
 # Directory
 ## 2020-2029
 ### 2026
 - [[@Billett2026-at|Being Innovative - Aligning Learning And Workplace Innovations]]
-- [[@Billett2026-sc|Learning Through Work]]
 - [[@Billett2026-wv|Learning Through Work - Personal Processes And Social Contributions]]
+- [[@Billett2026-sc|Learning Through Work]]
 - [[@Billett2026-ix|Occupations, Occupational Knowledge And Its Learning - Origins And Legacies]]
 - [[@Billett2026-br|Occupations, Situations And Knowledge Required For Work]]
 - [[@Billett2026-hs|Personal (Epistemological) Practices At Work]]
@@ -107,8 +107,8 @@ amended: 2027-01-01T09:08:08
 - [[@Schneider2017-bz|Preparing Students For Future Learning With Mixed Reality Interfaces]]
 - [[@Martin2017-cv|Skill Builders And The Evolution Of National Vocational Training Systems]]
 - [[@Bundgaard2017-am|Constructing Dialogues - On Architectural Potentials Of Montage]]
-- [[@Warhurst2017-dx|A New Social Construction Of Skill]]
 - [[@Warhurst2017-dt|A New Social Construction Of Skill]]
+- [[@Warhurst2017-dx|A New Social Construction Of Skill]]
 - [[@Dede2017-ny|Introduction - Virtual, Augmented, And Mixed Realities In Education]]
 - [[@Buntrock2017-pm|Prefabricated Housing In Japan]]
 - [[@Stanley2017-xe|Accreditation And Assessment In Vocational Education And Training]]
@@ -222,6 +222,7 @@ amended: 2027-01-01T09:08:08
 - [[@Mulder2011-or|The Concept Of Competence - Blessing Or Curse?]]
 - [[@Mehaut2011-yj|Savoir – The Organizing Principle Of French VET]]
 ### 2010
+- [[@Labaree2010-rt|How Dewey Lost - The Victory Of David Snedden And Social Efficiency In The Reform Of American Education]]
 - [[@Guile2010-oq|Afterword]]
 - [[@Guile2010-oc|Developing The Mediated Basis Of Learning]]
 - [[@Guile2010-uc|Higher Education And The Two Worlds Of Knowledge]]
