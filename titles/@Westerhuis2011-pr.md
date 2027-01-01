@@ -6,7 +6,6 @@ editor - 1: "[[Michaela Brockmann]]"
 editor - 2: "[[Linda Clarke]]"
 editor - 3: "[[Christopher Winch]]"
 key: "[[@Westerhuis2011-pr]]"
-booktitle: Knowledge, Skills, and Competence in the European Labour Market -  What’s in a Vocational Qualification?
 aliases:
   - The Meaning Of Competence
 publisher: "[[Routledge]]"
