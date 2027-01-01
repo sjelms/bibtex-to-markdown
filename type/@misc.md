@@ -1,6 +1,6 @@
 ---
 type: "[[@misc]]"
-amended: 2027-01-01T08:28:07
+amended: 2027-01-01T09:08:08
 ---
 
 # Directory
@@ -86,7 +86,6 @@ amended: 2027-01-01T08:28:07
 ### 2014
 - [[@Halaburda2014-dw|The Limits Of Scale]]
 - [[@Pinker2014-vh|Why Academics Stink At Writing]]
-- [[@Tallinn_University2014-wg|Tacit And Explicit Knowledge | Key Concepts In Information And Knowledge Management]]
 ### 2013
 - [[@Arieff2013-rp|Prefab Lives!]]
 - [[@Krugman2013-ut|An Ubernerd Weighs In]]
