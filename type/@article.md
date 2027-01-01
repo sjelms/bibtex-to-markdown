@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2026-12-29T13:58:19
+amended: 2027-01-01T06:34:16
 ---
 
 # Directory
@@ -370,6 +370,7 @@ amended: 2026-12-29T13:58:19
 - [[@Bleakley2006-zo|Broadening Conceptions Of Learning In Medical Education - The Message From Teamworking]]
 - [[@Fuller2006-ki|Continuity, Change And Conflict - The Role Of Learning And Knowing In Different Productive Systems]]
 - [[@Flyvbjerg2006-vk|Five Misunderstandings About Case-Study Research, Qualitative Inquiry,]]
+- [[@Collier2006-pv|Essentially Contested Concepts - Debates And Applications]]
 - [[@Autor2006-eo|The Polarization Of The U.s. Labor Market]]
 - [[@Taylor2006-hm|Making Meaning Of Local Nonformal Education - Practitioner’s Perspective]]
 - [[@Wing2006-tj|Computational Thinking]]
@@ -574,6 +575,8 @@ amended: 2026-12-29T13:58:19
 ### 1961
 - [[@Bruner1961-ca|The Act Of Discovery]]
 ## 1950-1959
+### 1956
+- [[@Gallie1956-jg|IX.—Essentially Contested Concepts]]
 ### 1954
 - [[@Lewis1954-fz|Economic Development With Unlimited Supplies Of Labour]]
 ### 1950

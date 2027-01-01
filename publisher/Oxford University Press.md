@@ -21,6 +21,7 @@ category:
 [[@Crouch2006-di|Skill Formation Systems]]
 [[@Felstead2017-or|Measuring Skills Stock, Job Skills, And Skills Mismatch]]
 [[@Gallace2014-lu|In Touch With The Future]]
+[[@Gallie1956-jg|IX.—Essentially Contested Concepts]]
 [[@Handel2017-ok|Measuring Job Content]]
 [[@Kuhn2016-bj|Expertise As A Practical Accomplishment Among Objects And Values]]
 [[@Lerman2017-ww|Skill Development In Middle Level Occupations]]
