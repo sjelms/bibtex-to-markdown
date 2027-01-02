@@ -11,7 +11,10 @@ aliases:
 
 ### Content:
 [[@Fenwick2010-yp|Workplace 'Learning' And Adult Education]]
+[[@Fenwick2014-fx|Reconceptualising Professional Learning]]
 
 #### Bibliography:
 
 ![[@Fenwick2010-yp]]
+
+![[@Fenwick2014-fx]]

@@ -99,6 +99,7 @@ category:
 [[@Felstead2009-ub|Setting The Scene]]
 [[@Felstead2009-ve|Promoting Health]]
 [[@Felstead2009-yz|Exercising To Music]]
+[[@Fenwick2014-fx|Reconceptualising Professional Learning]]
 [[@Forbes2020-sw|Lean Project Delivery And Integrated Practices In Modern Construction]]
 [[@Fuller2003-fy|Learning As Apprentices In The Contemporary UK Workplace]]
 [[@Fuller2004-dw|Introduction And Overview]]
