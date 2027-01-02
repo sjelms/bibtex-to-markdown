@@ -1,5 +1,5 @@
 ---
-author: "Tara J Fenwick"
+author: "Tara Fenwick"
 institution:
 field:
 type:
@@ -7,7 +7,7 @@ aliases:
   - Fenwick
 ---
 
-## Tara J Fenwick
+## Tara Fenwick
 
 ### Content:
 [[@Fenwick2010-yp|Workplace 'Learning' And Adult Education]]
