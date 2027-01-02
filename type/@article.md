@@ -1,6 +1,6 @@
 ---
 type: "[[@article]]"
-amended: 2027-01-01T13:46:49
+amended: 2027-01-02T06:11:28
 ---
 
 # Directory
@@ -329,6 +329,7 @@ amended: 2027-01-01T13:46:49
 - [[@Germano2010-rb|Comorbidity Of ADHD And Dyslexia]]
 - [[@Shook2010-ni|How To Change A Culture - Lessons From NUMMI]]
 - [[@Ellstrom2010-rw|Practice‐based Innovation - A Learning Perspective]]
+- [[@Fenwick2010-yp|Workplace 'Learning' And Adult Education - Messy Objects, Blurry Maps And Making Difference]]
 ## 2000-2009
 ### 2009
 - [[@Sparks2009-cr|Advanced Entry Adult Apprenticeship Training Scheme - A Case Study]]
