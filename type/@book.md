@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2027-01-02T06:55:40
+amended: 2027-01-02T06:57:21
 ---
 
 # Directory
@@ -254,7 +254,7 @@ amended: 2027-01-02T06:55:40
 - [[@Mayring2014-xu|Qualitative Content Analysis - Theoretical Foundation, Basic Procedures And Software Solution]]
 - [[@Billett2014-wf|Mimetic Learning At Work - Learning In The Circumstances Of Practice]]
 - [[@Levitt2014-pp|Think Like A Freak - Secrets Of The Rogue Economist]]
-- [[@Fenwick2014-fx|Reconceptualising Professional Learning]]
+- [[@Fenwick2014-fx|Reconceptualising Professional Learning - Sociomaterial Knowledges, Practices And Responsibilities]]
 - [[@Halttunen2014-de|Promoting, Assessing, Recognizing And Certifying Lifelong Learning - International Perspectives And Practices]]
 - [[@Kuckartz2014-st|Qualitative Text Analysis - A Guide To Methods, Practice, And Using Software]]
 - [[@Harari2014-do|Sapiens - A Brief History Of Humankind]]

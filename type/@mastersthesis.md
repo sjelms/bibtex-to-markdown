@@ -1,6 +1,6 @@
 ---
 type: "[[@mastersthesis]]"
-amended: 2027-01-02T06:55:40
+amended: 2027-01-02T06:57:21
 ---
 
 # Directory
