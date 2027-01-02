@@ -13,6 +13,7 @@ type: "[[@article]]"
 tags:
   - _BibTex-to-MD-Git
   - VET-TVET
+  - Billett
   - VET
   - Workplace-Learning
   - Knowledge-Skill-Acquisition

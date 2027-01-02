@@ -18,6 +18,7 @@ tags:
   - 00_TO-READ
   - _BibTex-to-MD-Git
   - llm-wiki-workflow
+  - Billett
   - _In-Readwise
   - Workplace-Learning
   - VET
