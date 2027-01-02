@@ -1,6 +1,6 @@
 ---
 type: "[[@book]]"
-amended: 2027-01-02T06:11:28
+amended: 2027-01-02T06:32:34
 ---
 
 # Directory
@@ -336,6 +336,7 @@ amended: 2027-01-02T06:11:28
 - [[@Eraut2007-dq|The Significance Of Workplace Learning For Individuals, Groups And Organisations]]
 - [[@Blyton2007-mf|Key Concepts In Work]]
 - [[@Feynman2007-tl|What Do You Care What Other People Think? Further Adventures Of A Curious Character]]
+- [[@Usher2007-bd|Lifelong Learning - Signs, Discourses, Practices]]
 ### 2006
 - [[@Lawson2006-pz|How Designers Think]]
 - [[@Levy2006-si|The New Division Of Labor - How Computers Are Creating The Next Job Market]]

@@ -28,3 +28,4 @@ category:
 [[@Nonaka2022-vg|Management By Eidetic Intuition]]
 [[@Pilz2024-cr|Informal Learning In Vocational Education And Training]]
 [[@Resnick1997-ju|Discourse, Tools, And Reasoning]]
+[[@Usher2007-bd|Lifelong Learning]]
